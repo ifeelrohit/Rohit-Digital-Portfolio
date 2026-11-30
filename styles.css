@@ -1,45 +1,76 @@
 /* ==========================================================================
    ROHIT MANAWARE — PROFESSIONAL DIGITAL PORTFOLIO STYLES
-   Design System: Refined Dark Navy, Accessible Contrast, Restrained Premium Feel
+   Visual Brand Identity: Navy / Cream / Coral Theme
+   Palette:
+     - Navy:  #14213D (Deep primary foundation, high-contrast dark surfaces)
+     - Cream: #F4EDE0 (Readable warm typography, soft light surfaces)
+     - Coral: #FF6B5B (Controlled interactive accents, CTA focus, highlights)
+   WCAG AA Conformance:
+     - Cream on Navy: 13.72:1 (Passes AAA)
+     - Navy on Cream: 13.72:1 (Passes AAA)
+     - Navy on Coral: 5.71:1 (Passes AA for all text sizes)
    ========================================================================== */
 
 :root {
-  --bg-dark: #070d18;
-  --bg-card: #0d1726;
-  --bg-alt: #0a1220;
-  --bg-surface: #132035;
-  --bg-highlight: #182842;
+  /* Core Brand Colors */
+  --color-navy: #14213D;
+  --color-cream: #F4EDE0;
+  --color-coral: #FF6B5B;
+
+  /* Surfaces & Backgrounds */
+  --bg-dark: #0d1629;              /* Deepest Navy backdrop */
+  --bg-primary: #14213D;           /* Foundation Navy */
+  --bg-card: #192a4d;              /* Elevated Navy container */
+  --bg-alt: #101c33;               /* Alternating section Navy */
+  --bg-surface: #20355f;           /* Lighter Navy component surface */
+  --bg-highlight: #274072;         /* Interactive Navy hover surface */
   
-  --border-subtle: #1c2d47;
-  --border-strong: #2a4165;
-  --border-active: #3b82f6;
+  /* Light Cream Surfaces (Contrasted cards/mockups) */
+  --surface-cream: #F4EDE0;
+  --surface-cream-alt: #e9e0cf;
+  --surface-cream-border: #ded2be;
 
-  --text-main: #f1f5f9;
-  --text-muted: #94a3b8;
-  --text-dim: #64748b;
+  /* Borders */
+  --border-subtle: #243961;
+  --border-strong: #36538a;
+  --border-active: #FF6B5B;        /* Coral active border */
+  --border-coral-subtle: rgba(255, 107, 91, 0.3);
+
+  /* Typography Colors */
+  --text-main: #F4EDE0;            /* Warm Cream for primary readability */
   --text-bright: #ffffff;
+  --text-muted: #d5cbba;           /* Muted warm cream */
+  --text-dim: #9aa8c2;             /* Subtle secondary text */
+  --text-navy: #14213D;            /* Navy for buttons & light surfaces */
 
-  --accent-primary: #2563eb;
-  --accent-hover: #1d4ed8;
-  --accent-gradient: linear-gradient(135deg, #38bdf8 0%, #3b82f6 50%, #6366f1 100%);
-  --accent-badge: #1e3a8a;
+  /* Interactive & Accent Tokens */
+  --accent-primary: #FF6B5B;       /* Vibrant Coral */
+  --accent-hover: #e85a4a;         /* Deep Coral */
+  --accent-badge: rgba(255, 107, 91, 0.16);
+  --accent-gradient: linear-gradient(135deg, #FF6B5B 0%, #ff8b7d 50%, #f4ede0 100%);
+  --accent-gradient-coral: linear-gradient(135deg, #FF6B5B 0%, #ff8577 100%);
 
+  /* Status Colors */
   --status-success: #10b981;
-  --status-info: #0284c7;
-  --status-neutral: #64748b;
+  --status-info: #38bdf8;
+  --status-neutral: #94a3b8;
 
+  /* Typography Families */
   --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-heading: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-mono: 'JetBrains Mono', monospace;
 
+  /* Border Radii */
   --radius-sm: 6px;
   --radius-md: 10px;
   --radius-lg: 16px;
   --radius-xl: 24px;
 
-  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.3);
-  --shadow-md: 0 6px 16px rgba(0, 0, 0, 0.4);
-  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.5);
+  /* Shadows */
+  --shadow-sm: 0 2px 4px rgba(10, 17, 31, 0.35);
+  --shadow-md: 0 6px 18px rgba(10, 17, 31, 0.45);
+  --shadow-lg: 0 14px 36px rgba(10, 17, 31, 0.6);
+  --shadow-coral: 0 6px 20px rgba(255, 107, 91, 0.35);
 }
 
 /* Base Reset & Typography */
@@ -73,11 +104,11 @@ a {
   position: absolute;
   top: -60px;
   left: 20px;
-  background-color: var(--accent-primary);
-  color: #ffffff;
+  background-color: var(--color-coral);
+  color: var(--color-navy);
   padding: 10px 18px;
   font-family: var(--font-heading);
-  font-weight: 700;
+  font-weight: 800;
   font-size: 0.9rem;
   border-radius: var(--radius-sm);
   z-index: 9999;
@@ -87,12 +118,12 @@ a {
 
 .skip-to-content:focus {
   top: 15px;
-  outline: 3px solid #ffffff;
+  outline: 3px solid var(--color-cream);
   outline-offset: 2px;
 }
 
 a:focus-visible, button:focus-visible {
-  outline: 2px solid var(--accent-primary);
+  outline: 2px solid var(--color-coral);
   outline-offset: 3px;
 }
 
@@ -103,7 +134,7 @@ a:focus-visible, button:focus-visible {
   justify-content: center;
   gap: 8px;
   font-family: var(--font-heading);
-  font-weight: 600;
+  font-weight: 700;
   font-size: 0.95rem;
   padding: 12px 24px;
   border-radius: var(--radius-sm);
@@ -112,21 +143,23 @@ a:focus-visible, button:focus-visible {
   border: none;
 }
 
+/* Coral Primary CTA Button with Navy Text */
 .btn-primary {
-  background: var(--accent-gradient);
-  color: #ffffff;
-  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);
+  background: var(--accent-gradient-coral);
+  color: var(--color-navy);
+  box-shadow: var(--shadow-coral);
 }
 
 .btn-primary:hover {
+  background: #ff5442;
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(37, 99, 235, 0.5);
-  color: #fff;
+  box-shadow: 0 8px 24px rgba(255, 107, 91, 0.5);
+  color: var(--color-navy);
 }
 
 .btn-secondary {
   background-color: var(--bg-surface);
-  color: var(--text-main);
+  color: var(--color-cream);
   border: 1px solid var(--border-strong);
 }
 
@@ -134,6 +167,7 @@ a:focus-visible, button:focus-visible {
   background-color: var(--bg-highlight);
   border-color: var(--border-active);
   transform: translateY(-2px);
+  color: var(--color-cream);
 }
 
 .btn-ghost {
@@ -143,26 +177,28 @@ a:focus-visible, button:focus-visible {
 }
 
 .btn-ghost:hover {
-  color: var(--text-main);
+  color: var(--color-cream);
   border-color: var(--border-strong);
-  background-color: rgba(255, 255, 255, 0.03);
+  background-color: rgba(244, 237, 224, 0.04);
 }
 
 .btn-primary-sm {
-  background-color: var(--accent-primary);
-  color: #fff;
+  background-color: var(--color-coral);
+  color: var(--color-navy);
+  font-weight: 800;
   padding: 8px 16px;
   font-size: 0.85rem;
   border-radius: var(--radius-sm);
 }
 
 .btn-primary-sm:hover {
-  background-color: var(--accent-hover);
+  background-color: #ff5442;
+  color: var(--color-navy);
 }
 
 .btn-outline-sm {
   background-color: transparent;
-  color: var(--text-muted);
+  color: var(--color-cream);
   border: 1px solid var(--border-strong);
   padding: 8px 16px;
   font-size: 0.85rem;
@@ -170,13 +206,13 @@ a:focus-visible, button:focus-visible {
 }
 
 .btn-outline-sm:hover {
-  color: var(--text-main);
-  border-color: var(--border-active);
-  background-color: rgba(59, 130, 246, 0.05);
+  color: var(--color-navy);
+  background-color: var(--color-cream);
+  border-color: var(--color-cream);
 }
 
 .gradient-text {
-  background: var(--accent-gradient);
+  background: linear-gradient(135deg, #FF6B5B 0%, #ffa599 45%, #F4EDE0 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -186,8 +222,8 @@ a:focus-visible, button:focus-visible {
   position: sticky;
   top: 0;
   z-index: 1000;
-  background-color: rgba(7, 13, 24, 0.9);
-  backdrop-filter: blur(12px);
+  background-color: rgba(13, 22, 41, 0.94);
+  backdrop-filter: blur(14px);
   border-bottom: 1px solid var(--border-subtle);
   padding: 14px 0;
 }
@@ -208,10 +244,10 @@ a:focus-visible, button:focus-visible {
 }
 
 .brand-badge {
-  background: var(--accent-gradient);
-  color: #fff;
+  background: var(--color-coral);
+  color: var(--color-navy);
   font-family: var(--font-heading);
-  font-weight: 800;
+  font-weight: 900;
   font-size: 0.85rem;
   padding: 5px 8px;
   border-radius: var(--radius-sm);
@@ -222,7 +258,7 @@ a:focus-visible, button:focus-visible {
   font-family: var(--font-heading);
   font-weight: 700;
   font-size: 1.05rem;
-  color: var(--text-main);
+  color: var(--color-cream);
 }
 
 .main-nav {
@@ -236,10 +272,11 @@ a:focus-visible, button:focus-visible {
   font-weight: 500;
   color: var(--text-muted);
   transition: color 0.2s ease;
+  position: relative;
 }
 
-.main-nav a:hover {
-  color: var(--text-main);
+.main-nav a:hover, .main-nav a:focus {
+  color: var(--color-coral);
 }
 
 .header-actions {
@@ -268,13 +305,14 @@ a:focus-visible, button:focus-visible {
   display: block;
   width: 20px;
   height: 2px;
-  background-color: var(--text-main);
+  background-color: var(--color-cream);
   border-radius: 2px;
   transition: transform 0.2s ease, opacity 0.2s ease;
 }
 
 .mobile-nav-toggle.is-active .hamburger-bar:nth-child(1) {
   transform: translateY(6px) rotate(45deg);
+  background-color: var(--color-coral);
 }
 
 .mobile-nav-toggle.is-active .hamburger-bar:nth-child(2) {
@@ -283,13 +321,14 @@ a:focus-visible, button:focus-visible {
 
 .mobile-nav-toggle.is-active .hamburger-bar:nth-child(3) {
   transform: translateY(-6px) rotate(-45deg);
+  background-color: var(--color-coral);
 }
 
 /* Mobile Nav Menu Drawer */
 .mobile-nav-menu {
   display: none;
   background-color: var(--bg-card);
-  border-bottom: 1px solid var(--border-strong);
+  border-bottom: 2px solid var(--color-coral);
   padding: 20px 24px;
   box-shadow: var(--shadow-lg);
 }
@@ -310,14 +349,14 @@ a:focus-visible, button:focus-visible {
   font-family: var(--font-heading);
   font-size: 1.05rem;
   font-weight: 600;
-  color: var(--text-main);
+  color: var(--color-cream);
   padding: 10px 0;
   border-bottom: 1px solid var(--border-subtle);
   transition: color 0.2s ease, padding-left 0.2s ease;
 }
 
 .mobile-nav-link:hover, .mobile-nav-link:focus {
-  color: #60a5fa;
+  color: var(--color-coral);
   padding-left: 6px;
 }
 
@@ -334,8 +373,9 @@ a:focus-visible, button:focus-visible {
 
 /* ==================== HERO SECTION ==================== */
 .hero-section {
-  padding: 80px 0 100px 0;
-  background: radial-gradient(circle at 80% 20%, rgba(37, 99, 235, 0.08) 0%, transparent 60%);
+  padding: 85px 0 105px 0;
+  background: radial-gradient(circle at 82% 18%, rgba(255, 107, 91, 0.08) 0%, transparent 55%),
+              radial-gradient(circle at 15% 75%, rgba(32, 53, 95, 0.3) 0%, transparent 50%);
   border-bottom: 1px solid var(--border-subtle);
 }
 
@@ -353,9 +393,9 @@ a:focus-visible, button:focus-visible {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  background-color: rgba(37, 99, 235, 0.12);
-  border: 1px solid rgba(59, 130, 246, 0.25);
-  color: #60a5fa;
+  background-color: rgba(255, 107, 91, 0.12);
+  border: 1px solid var(--border-coral-subtle);
+  color: var(--color-coral);
   font-family: var(--font-mono);
   font-size: 0.78rem;
   font-weight: 600;
@@ -369,8 +409,8 @@ a:focus-visible, button:focus-visible {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background-color: #60a5fa;
-  box-shadow: 0 0 8px #60a5fa;
+  background-color: var(--color-coral);
+  box-shadow: 0 0 8px var(--color-coral);
 }
 
 .hero-title {
@@ -380,13 +420,14 @@ a:focus-visible, button:focus-visible {
   letter-spacing: -0.5px;
   line-height: 1.15;
   margin-bottom: 12px;
+  color: var(--color-cream);
 }
 
 .hero-subtitle {
   font-family: var(--font-heading);
   font-weight: 700;
   font-size: 1.45rem;
-  color: #93c5fd;
+  color: var(--color-cream);
   margin-bottom: 10px;
 }
 
@@ -420,7 +461,7 @@ a:focus-visible, button:focus-visible {
 .visual-card {
   width: 100%;
   max-width: 440px;
-  background: linear-gradient(145deg, #0e1b2e 0%, #08111d 100%);
+  background: linear-gradient(150deg, #1c2e54 0%, #13203c 100%);
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-lg);
   padding: 28px;
@@ -439,14 +480,14 @@ a:focus-visible, button:focus-visible {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background-color: var(--status-success);
-  box-shadow: 0 0 10px var(--status-success);
+  background-color: var(--color-coral);
+  box-shadow: 0 0 10px var(--color-coral);
 }
 
 .visual-label {
   font-family: var(--font-mono);
   font-size: 0.75rem;
-  color: var(--text-dim);
+  color: var(--color-cream);
   letter-spacing: 1px;
 }
 
@@ -458,7 +499,7 @@ a:focus-visible, button:focus-visible {
   font-family: var(--font-heading);
   font-size: 3.2rem;
   font-weight: 800;
-  color: #ffffff;
+  color: var(--color-coral);
   line-height: 1;
   display: block;
   margin-bottom: 6px;
@@ -466,7 +507,7 @@ a:focus-visible, button:focus-visible {
 
 .metric-label {
   font-size: 0.95rem;
-  color: var(--text-muted);
+  color: var(--color-cream);
   font-weight: 500;
 }
 
@@ -486,7 +527,7 @@ a:focus-visible, button:focus-visible {
 .cap-tag {
   background-color: var(--bg-surface);
   border: 1px solid var(--border-subtle);
-  color: #cbd5e1;
+  color: var(--color-cream);
   font-size: 0.8rem;
   padding: 5px 10px;
   border-radius: var(--radius-sm);
@@ -522,8 +563,8 @@ a:focus-visible, button:focus-visible {
   display: block;
   font-family: var(--font-mono);
   font-size: 0.8rem;
-  font-weight: 600;
-  color: #60a5fa;
+  font-weight: 700;
+  color: var(--color-coral);
   letter-spacing: 1.5px;
   margin-bottom: 8px;
 }
@@ -532,7 +573,7 @@ a:focus-visible, button:focus-visible {
   font-family: var(--font-heading);
   font-size: 2.2rem;
   font-weight: 800;
-  color: var(--text-bright);
+  color: var(--color-cream);
   letter-spacing: -0.5px;
   margin-bottom: 8px;
 }
@@ -552,7 +593,7 @@ a:focus-visible, button:focus-visible {
 
 .about-narrative p {
   font-size: 1.05rem;
-  color: #cbd5e1;
+  color: var(--text-main);
   line-height: 1.7;
   margin-bottom: 20px;
   text-align: justify;
@@ -573,11 +614,12 @@ a:focus-visible, button:focus-visible {
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
   padding: 20px;
-  transition: border-color 0.2s ease;
+  transition: border-color 0.2s ease, transform 0.2s ease;
 }
 
 .pillar-card:hover {
-  border-color: var(--border-strong);
+  border-color: var(--color-coral);
+  transform: translateY(-2px);
 }
 
 .pillar-icon {
@@ -589,7 +631,7 @@ a:focus-visible, button:focus-visible {
   font-family: var(--font-heading);
   font-size: 1.05rem;
   font-weight: 700;
-  color: #ffffff;
+  color: var(--color-cream);
   margin-bottom: 6px;
 }
 
@@ -630,7 +672,7 @@ a:focus-visible, button:focus-visible {
   height: 18px;
   border-radius: 50%;
   background-color: var(--bg-dark);
-  border: 3px solid var(--accent-primary);
+  border: 3px solid var(--color-coral);
 }
 
 .timeline-content {
@@ -656,20 +698,21 @@ a:focus-visible, button:focus-visible {
   font-family: var(--font-heading);
   font-size: 1.25rem;
   font-weight: 700;
-  color: #ffffff;
+  color: var(--color-cream);
 }
 
 .company-name {
   font-size: 0.95rem;
-  color: #93c5fd;
-  font-weight: 500;
+  color: var(--color-coral);
+  font-weight: 600;
 }
 
 .exp-period {
   font-family: var(--font-mono);
   font-size: 0.85rem;
-  color: var(--text-dim);
+  color: var(--color-cream);
   background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
   padding: 4px 10px;
   border-radius: var(--radius-sm);
   white-space: nowrap;
@@ -698,7 +741,7 @@ a:focus-visible, button:focus-visible {
   position: relative;
   padding-left: 20px;
   font-size: 0.95rem;
-  color: #cbd5e1;
+  color: var(--text-main);
   line-height: 1.55;
 }
 
@@ -706,13 +749,13 @@ a:focus-visible, button:focus-visible {
   content: '▹';
   position: absolute;
   left: 0;
-  color: var(--accent-primary);
+  color: var(--color-coral);
   font-weight: bold;
 }
 
 /* ==================== FEATURED PROJECTS ==================== */
 .flagship-card {
-  background: linear-gradient(180deg, #0d1a2d 0%, #08111e 100%);
+  background: linear-gradient(170deg, #1c2e54 0%, #121e36 100%);
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-xl);
   display: grid;
@@ -723,19 +766,21 @@ a:focus-visible, button:focus-visible {
   margin-bottom: 48px;
 }
 
+/* Premium Contrasting Cream Surface for Flagship Browser Mockup */
 .browser-mockup {
-  background-color: #060b13;
-  border: 1px solid var(--border-subtle);
+  background-color: var(--surface-cream);
+  border: 1px solid var(--surface-cream-border);
   border-radius: var(--radius-lg);
   overflow: hidden;
   height: 100%;
   display: flex;
   flex-direction: column;
+  box-shadow: var(--shadow-md);
 }
 
 .browser-header {
-  background-color: #0a111a;
-  border-bottom: 1px solid var(--border-subtle);
+  background-color: #ebdcc6;
+  border-bottom: 1px solid var(--surface-cream-border);
   padding: 10px 14px;
   display: flex;
   align-items: center;
@@ -753,15 +798,17 @@ a:focus-visible, button:focus-visible {
   border-radius: 50%;
 }
 
-.dot.red { background-color: #ef4444; }
-.dot.yellow { background-color: #f59e0b; }
-.dot.green { background-color: #10b981; }
+.dot.red { background-color: #FF6B5B; }
+.dot.yellow { background-color: #e09f3e; }
+.dot.green { background-color: #2a9d8f; }
 
 .browser-address {
   font-family: var(--font-mono);
   font-size: 0.78rem;
-  color: #94a3b8;
-  background-color: #02060b;
+  color: var(--color-navy);
+  font-weight: 600;
+  background-color: #fcf9f2;
+  border: 1px solid #d4c5ac;
   padding: 4px 10px;
   border-radius: 4px;
   flex-grow: 1;
@@ -773,6 +820,8 @@ a:focus-visible, button:focus-visible {
   display: flex;
   flex-direction: column;
   justify-content: center;
+  background-color: var(--surface-cream);
+  color: var(--color-navy);
 }
 
 .live-status-pill {
@@ -782,7 +831,7 @@ a:focus-visible, button:focus-visible {
   font-family: var(--font-mono);
   font-size: 0.75rem;
   font-weight: 700;
-  color: var(--status-success);
+  color: #1f6b55;
   margin-bottom: 14px;
 }
 
@@ -790,21 +839,21 @@ a:focus-visible, button:focus-visible {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background-color: var(--status-success);
-  box-shadow: 0 0 10px var(--status-success);
+  background-color: #2a9d8f;
+  box-shadow: 0 0 8px #2a9d8f;
 }
 
 .mockup-title {
   font-family: var(--font-heading);
   font-size: 1.45rem;
   font-weight: 800;
-  color: #ffffff;
+  color: var(--color-navy);
   margin-bottom: 10px;
 }
 
 .mockup-desc {
   font-size: 0.9rem;
-  color: var(--text-muted);
+  color: #3b4b66;
   line-height: 1.5;
   margin-bottom: 18px;
 }
@@ -819,9 +868,10 @@ a:focus-visible, button:focus-visible {
 .mockup-tags span {
   font-family: var(--font-mono);
   font-size: 0.75rem;
-  background-color: var(--bg-surface);
-  border: 1px solid var(--border-subtle);
-  color: #93c5fd;
+  font-weight: 600;
+  background-color: #ebdcc6;
+  border: 1px solid #d4c5ac;
+  color: var(--color-navy);
   padding: 3px 8px;
   border-radius: 4px;
 }
@@ -830,7 +880,7 @@ a:focus-visible, button:focus-visible {
   font-family: var(--font-mono);
   font-size: 0.75rem;
   font-weight: 700;
-  color: #38bdf8;
+  color: var(--color-coral);
   letter-spacing: 1px;
   margin-bottom: 6px;
 }
@@ -839,13 +889,13 @@ a:focus-visible, button:focus-visible {
   font-family: var(--font-heading);
   font-size: 1.85rem;
   font-weight: 800;
-  color: #ffffff;
+  color: var(--color-cream);
   margin-bottom: 12px;
 }
 
 .project-overview {
   font-size: 1rem;
-  color: #cbd5e1;
+  color: var(--text-main);
   line-height: 1.6;
   margin-bottom: 20px;
 }
@@ -859,16 +909,16 @@ a:focus-visible, button:focus-visible {
 
 .breakdown-item {
   font-size: 0.92rem;
-  color: #94a3b8;
+  color: var(--text-muted);
   line-height: 1.55;
-  background-color: rgba(255, 255, 255, 0.02);
+  background-color: rgba(244, 237, 224, 0.04);
   padding: 10px 14px;
-  border-left: 3px solid var(--accent-primary);
+  border-left: 3px solid var(--color-coral);
   border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
 }
 
 .breakdown-item strong {
-  color: #f1f5f9;
+  color: var(--color-cream);
 }
 
 .tech-pill-list {
@@ -883,7 +933,7 @@ a:focus-visible, button:focus-visible {
   border: 1px solid var(--border-strong);
   font-size: 0.8rem;
   font-weight: 600;
-  color: #93c5fd;
+  color: var(--color-cream);
   padding: 4px 10px;
   border-radius: var(--radius-sm);
 }
@@ -907,12 +957,13 @@ a:focus-visible, button:focus-visible {
   padding: 28px;
   display: flex;
   flex-direction: column;
-  transition: transform 0.2s ease, border-color 0.2s ease;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .project-card:hover {
   transform: translateY(-3px);
-  border-color: var(--border-strong);
+  border-color: var(--color-coral);
+  box-shadow: 0 8px 24px rgba(10, 17, 31, 0.5);
 }
 
 .card-top {
@@ -929,47 +980,48 @@ a:focus-visible, button:focus-visible {
 .status-badge {
   font-family: var(--font-mono);
   font-size: 0.72rem;
-  font-weight: 600;
+  font-weight: 700;
   padding: 3px 8px;
   border-radius: 9999px;
 }
 
 .status-badge.success {
-  background-color: rgba(16, 185, 129, 0.12);
-  color: #34d399;
-  border: 1px solid rgba(16, 185, 129, 0.3);
+  background-color: rgba(255, 107, 91, 0.15);
+  color: var(--color-coral);
+  border: 1px solid var(--border-coral-subtle);
 }
 
 .status-badge.info {
-  background-color: rgba(2, 132, 199, 0.12);
-  color: #38bdf8;
-  border: 1px solid rgba(2, 132, 199, 0.3);
+  background-color: rgba(244, 237, 224, 0.12);
+  color: var(--color-cream);
+  border: 1px solid rgba(244, 237, 224, 0.25);
 }
 
 .status-badge.neutral {
-  background-color: rgba(100, 116, 139, 0.15);
-  color: #94a3b8;
-  border: 1px solid rgba(100, 116, 139, 0.3);
+  background-color: rgba(154, 168, 194, 0.15);
+  color: var(--text-dim);
+  border: 1px solid rgba(154, 168, 194, 0.3);
 }
 
 .card-title {
   font-family: var(--font-heading);
   font-size: 1.3rem;
   font-weight: 700;
-  color: #ffffff;
+  color: var(--color-cream);
   margin-bottom: 4px;
 }
 
 .card-meta {
   font-family: var(--font-mono);
   font-size: 0.78rem;
-  color: #60a5fa;
+  font-weight: 600;
+  color: var(--color-coral);
   margin-bottom: 12px;
 }
 
 .card-desc {
   font-size: 0.95rem;
-  color: #cbd5e1;
+  color: var(--text-main);
   line-height: 1.55;
   margin-bottom: 16px;
 }
@@ -979,13 +1031,13 @@ a:focus-visible, button:focus-visible {
   flex-direction: column;
   gap: 8px;
   font-size: 0.88rem;
-  color: #94a3b8;
+  color: var(--text-muted);
   margin-bottom: 20px;
   flex-grow: 1;
 }
 
 .card-facts div strong {
-  color: #e2e8f0;
+  color: var(--color-cream);
 }
 
 .card-actions {
@@ -999,15 +1051,15 @@ a:focus-visible, button:focus-visible {
 .link-btn {
   font-family: var(--font-heading);
   font-size: 0.88rem;
-  font-weight: 600;
-  color: #60a5fa;
+  font-weight: 700;
+  color: var(--color-coral);
   display: inline-flex;
   align-items: center;
   gap: 4px;
 }
 
 .link-btn:hover {
-  color: #93c5fd;
+  color: #ff8b7d;
   text-decoration: underline;
 }
 
@@ -1029,13 +1081,18 @@ a:focus-visible, button:focus-visible {
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
   padding: 24px;
+  transition: border-color 0.2s ease;
+}
+
+.skill-category:hover {
+  border-color: var(--border-strong);
 }
 
 .skill-category h3 {
   font-family: var(--font-heading);
   font-size: 1.05rem;
   font-weight: 700;
-  color: #ffffff;
+  color: var(--color-cream);
   margin-bottom: 16px;
   border-bottom: 1px solid var(--border-subtle);
   padding-bottom: 8px;
@@ -1050,7 +1107,7 @@ a:focus-visible, button:focus-visible {
 
 .skill-list li {
   font-size: 0.9rem;
-  color: #cbd5e1;
+  color: var(--text-main);
   position: relative;
   padding-left: 16px;
 }
@@ -1059,7 +1116,8 @@ a:focus-visible, button:focus-visible {
   content: '•';
   position: absolute;
   left: 0;
-  color: #60a5fa;
+  color: var(--color-coral);
+  font-weight: bold;
 }
 
 /* ==================== EDUCATION & CERTIFICATIONS ==================== */
@@ -1073,7 +1131,7 @@ a:focus-visible, button:focus-visible {
   font-family: var(--font-heading);
   font-size: 1.25rem;
   font-weight: 700;
-  color: #ffffff;
+  color: var(--color-cream);
   margin-bottom: 20px;
 }
 
@@ -1089,13 +1147,14 @@ a:focus-visible, button:focus-visible {
   font-family: var(--font-heading);
   font-size: 1.05rem;
   font-weight: 700;
-  color: #ffffff;
+  color: var(--color-cream);
   margin-bottom: 4px;
 }
 
 .edu-meta {
   font-size: 0.9rem;
-  color: #93c5fd;
+  color: var(--color-coral);
+  font-weight: 600;
 }
 
 .cert-group {
@@ -1110,7 +1169,7 @@ a:focus-visible, button:focus-visible {
   font-family: var(--font-heading);
   font-size: 0.95rem;
   font-weight: 700;
-  color: #60a5fa;
+  color: var(--color-coral);
   margin-bottom: 12px;
 }
 
@@ -1123,7 +1182,7 @@ a:focus-visible, button:focus-visible {
 
 .cert-list li {
   font-size: 0.88rem;
-  color: #cbd5e1;
+  color: var(--text-main);
   line-height: 1.5;
 }
 
@@ -1145,38 +1204,47 @@ a:focus-visible, button:focus-visible {
   overflow: hidden;
   display: flex;
   flex-direction: column;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--color-coral);
 }
 
 .profile-cover {
   padding: 32px 20px;
   text-align: center;
-  color: #ffffff;
+  color: var(--color-navy);
   display: flex;
   flex-direction: column;
   gap: 6px;
 }
 
-.profile-cover.c1 { background: linear-gradient(135deg, #1e3a8a, #0f172a); }
-.profile-cover.c2 { background: linear-gradient(135deg, #065f46, #0f172a); }
-.profile-cover.c3 { background: linear-gradient(135deg, #7c2d12, #0f172a); }
-.profile-cover.c4 { background: linear-gradient(135deg, #4c1d95, #0f172a); }
+/* Sophisticated Navy-Cream-Coral Card Covers */
+.profile-cover.c1 { background: linear-gradient(135deg, #FF6B5B 0%, #e05b4c 100%); color: var(--color-navy); }
+.profile-cover.c2 { background: linear-gradient(135deg, #F4EDE0 0%, #ded2be 100%); color: var(--color-navy); }
+.profile-cover.c3 { background: linear-gradient(135deg, #274072 0%, #14213D 100%); color: var(--color-cream); }
+.profile-cover.c4 { background: linear-gradient(135deg, #1c2e54 0%, #101c33 100%); color: var(--color-coral); }
 
 .profile-cover small {
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.72rem;
+  font-weight: 700;
   letter-spacing: 1px;
-  opacity: 0.8;
+  opacity: 0.9;
 }
 
 .profile-cover strong {
   font-family: var(--font-heading);
   font-size: 1.3rem;
   letter-spacing: 0.5px;
+  font-weight: 800;
 }
 
 .profile-cover span {
   font-size: 0.8rem;
-  opacity: 0.9;
+  opacity: 0.95;
 }
 
 .profile-content {
@@ -1189,7 +1257,7 @@ a:focus-visible, button:focus-visible {
 .profile-content h4 {
   font-family: var(--font-heading);
   font-size: 1.05rem;
-  color: #ffffff;
+  color: var(--color-cream);
   margin-bottom: 6px;
 }
 
@@ -1208,7 +1276,7 @@ a:focus-visible, button:focus-visible {
 
 /* ==================== FOOTER ==================== */
 .site-footer {
-  background-color: #040810;
+  background-color: #09101e;
   border-top: 1px solid var(--border-subtle);
   padding: 70px 0 30px 0;
 }
@@ -1232,8 +1300,8 @@ a:focus-visible, button:focus-visible {
 .footer-eyebrow {
   font-family: var(--font-mono);
   font-size: 0.78rem;
-  font-weight: 600;
-  color: #60a5fa;
+  font-weight: 700;
+  color: var(--color-coral);
   letter-spacing: 1.5px;
   margin-bottom: 8px;
   display: block;
@@ -1243,7 +1311,7 @@ a:focus-visible, button:focus-visible {
   font-family: var(--font-heading);
   font-size: 2.4rem;
   font-weight: 800;
-  color: #ffffff;
+  color: var(--color-cream);
   margin-bottom: 12px;
 }
 
@@ -1262,42 +1330,48 @@ a:focus-visible, button:focus-visible {
 }
 
 .btn-whatsapp {
-  background-color: #059669;
-  color: #ffffff;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  color: var(--color-cream);
 }
 
 .btn-whatsapp:hover {
-  background-color: #047857;
+  background-color: var(--bg-highlight);
+  border-color: var(--color-coral);
+  color: var(--color-coral);
 }
 
 .btn-linkedin {
-  background-color: #0284c7;
-  color: #ffffff;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  color: var(--color-cream);
 }
 
 .btn-linkedin:hover {
-  background-color: #0369a1;
+  background-color: var(--bg-highlight);
+  border-color: var(--color-coral);
+  color: var(--color-coral);
 }
 
 .btn-email {
-  background-color: var(--bg-surface);
-  border: 1px solid var(--border-strong);
-  color: var(--text-main);
+  background-color: var(--color-coral);
+  color: var(--color-navy);
+  font-weight: 800;
 }
 
 .btn-email:hover {
-  background-color: var(--bg-highlight);
-  border-color: var(--border-active);
+  background-color: #ff5442;
+  color: var(--color-navy);
 }
 
-/* Resume Download Box */
+/* Resume Download Box in Footer */
 .footer-resume-box {
   display: flex;
   justify-content: flex-end;
 }
 
 .resume-card-link {
-  background: linear-gradient(145deg, #0e1b2e, #09121f);
+  background: linear-gradient(150deg, #1c2e54 0%, #13203c 100%);
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-lg);
   padding: 24px;
@@ -1311,20 +1385,21 @@ a:focus-visible, button:focus-visible {
 }
 
 .resume-card-link:hover {
-  border-color: var(--border-active);
+  border-color: var(--color-coral);
+  box-shadow: var(--shadow-coral);
   transform: translateY(-2px);
 }
 
 .resume-icon {
   font-size: 2.2rem;
-  color: #60a5fa;
+  color: var(--color-coral);
 }
 
 .resume-info strong {
   display: block;
   font-family: var(--font-heading);
   font-size: 1.15rem;
-  color: #ffffff;
+  color: var(--color-cream);
   margin-bottom: 4px;
 }
 
@@ -1336,7 +1411,7 @@ a:focus-visible, button:focus-visible {
 
 .resume-action-arrow {
   font-size: 1.8rem;
-  color: #60a5fa;
+  color: var(--color-coral);
   margin-left: auto;
 }
 
@@ -1357,7 +1432,7 @@ a:focus-visible, button:focus-visible {
 }
 
 .bottom-brand b {
-  color: #60a5fa;
+  color: var(--color-coral);
 }
 
 .bottom-meta {
