@@ -3,3 +3,24 @@
 @media(max-width:900px){header nav{display:none}.hero{min-height:720px}.copy{width:100%}.hero-art{opacity:.3;width:100%;right:-15%}.featured{grid-template-columns:1fr}.profiles{grid-template-columns:repeat(2,1fr)}.video-grid{grid-template-columns:repeat(2,1fr)}.about,.foot{grid-template-columns:1fr;gap:35px}.resume-box{border-left:0;border-top:1px solid #304051;padding:30px 0 0}}@media(max-width:560px){.contact-buttons{gap:7px}.contact-btn{font-size:9px;padding:10px 12px}header{padding:0 20px}.brand span{display:none}.pill{padding:10px 13px;margin-left:10px}.hero{padding:105px 20px 45px}.hero h1{font-size:43px;letter-spacing:-2px}.hero h2{font-size:21px}.caps{flex-wrap:wrap;gap:18px}.caps span{width:125px;margin:0}.section{padding-left:20px;padding-right:20px}.heading{align-items:flex-start;flex-wrap:wrap}.heading>div:nth-child(2){max-width:calc(100% - 65px)}.outline{margin-left:65px;margin-top:-10px}.info{padding:28px 24px}.profiles,.video-grid{grid-template-columns:1fr}.thumb{height:220px}.about{padding:55px 20px}footer{padding:55px 20px 20px}.foot h2{font-size:34px}.bottom{flex-wrap:wrap}.bottom span:nth-child(3){border:0;padding:0}}
 
 .videos{padding-top:0}.videos .heading{margin-top:8px}.video-grid article a{display:block}.video-grid .thumb img{object-fit:cover}
+
+
+/* AGECO Digital Platform Branded Preview */
+.adp-card-link{display:block;height:100%;text-decoration:none;position:relative;background:linear-gradient(145deg,#0c1626,#14233a);padding:24px;box-sizing:border-box;cursor:pointer;overflow:hidden}
+.adp-browser-bar{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,0.06);padding:8px 12px;border-radius:8px;margin-bottom:18px;border:1px solid rgba(255,255,255,0.08)}
+.adp-dots{display:flex;gap:5px}
+.adp-dot{width:9px;height:9px;border-radius:50%;display:inline-block}
+.adp-dot.red{background:#ff5f56}
+.adp-dot.yellow{background:#ffbd2e}
+.adp-dot.green{background:#27c93f}
+.adp-url-pill{margin-left:auto;font-family:monospace;font-size:11px;color:#8ba9db;background:rgba(0,0,0,0.25);padding:3px 12px;border-radius:99px;border:1px solid rgba(255,255,255,0.05);letter-spacing:0.3px}
+.adp-content{display:flex;flex-direction:column;align-items:center;text-align:center;padding:10px 8px}
+.adp-badge{display:inline-flex;align-items:center;gap:6px;padding:4px 11px;background:rgba(52,115,241,0.18);border:1px solid rgba(78,130,255,0.35);border-radius:99px;color:#82b4ff;font-size:10px;font-weight:700;letter-spacing:1px;margin-bottom:10px}
+.adp-badge-pulse{width:6px;height:6px;border-radius:50%;background:#38ef7d;box-shadow:0 0 8px #38ef7d;animation:adpPulse 2s infinite}
+@keyframes adpPulse{0%,100%{opacity:1}50%{opacity:0.4}}
+.adp-heading{color:#ffffff;font-size:21px;font-weight:800;letter-spacing:-0.5px;margin:0 0 8px 0;line-height:1.2}
+.adp-sub{color:#90a7cb;font-size:12px;line-height:1.45;max-width:360px;margin:0 0 16px 0}
+.adp-tags{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;max-width:390px;margin-bottom:18px}
+.adp-tag{background:rgba(255,255,255,0.08);color:#b3cbf7;padding:4px 8px;border-radius:5px;font-size:10px;font-weight:600;border:1px solid rgba(255,255,255,0.08)}
+.adp-btn{display:inline-flex;align-items:center;gap:6px;background:#3473f1;color:#ffffff;padding:8px 18px;border-radius:99px;font-size:11px;font-weight:700;box-shadow:0 4px 14px rgba(52,115,241,0.4);transition:all 0.2s ease}
+.adp-card-link:hover .adp-btn{background:#4e87ff;transform:translateY(-1px);box-shadow:0 6px 18px rgba(52,115,241,0.5)}
