@@ -3,31 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
+  <meta name="theme-color" content="#14213D">
+
   <!-- Primary Meta Tags -->
   <title>Rohit Manaware — Business Systems &amp; Digital Solutions Professional</title>
   <meta name="title" content="Rohit Manaware — Business Systems &amp; Digital Solutions Professional">
   <meta name="description" content="Professional portfolio of Rohit Manaware. 8+ years across Business Operations, Finance, Process Automation, Advanced Excel/VBA, and AI-Assisted Full-Stack Digital Platforms.">
   <meta name="author" content="Rohit Manaware">
   <link rel="canonical" href="https://ifeelrohit.github.io/Rohit-Digital-Portfolio/">
-  
+
   <!-- Open Graph / Facebook / LinkedIn -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ifeelrohit.github.io/Rohit-Digital-Portfolio/">
   <meta property="og:title" content="Rohit Manaware — Business Systems &amp; Digital Solutions Professional">
   <meta property="og:description" content="Explore business software projects, automation tools, and 8+ years of operational leadership experience.">
   <meta property="og:site_name" content="Rohit Manaware Portfolio">
-  
+
   <!-- Twitter -->
   <meta property="twitter:card" content="summary_large_image">
   <meta property="twitter:url" content="https://ifeelrohit.github.io/Rohit-Digital-Portfolio/">
   <meta property="twitter:title" content="Rohit Manaware — Business Systems &amp; Digital Solutions Professional">
   <meta property="twitter:description" content="Explore business software projects, automation tools, and 8+ years of operational leadership experience.">
-  
+
+  <!-- Progressive enhancement flag so content remains 100% visible without JS -->
+  <script>document.documentElement.classList.add('js-enhanced');</script>
+
   <!-- Fonts & Stylesheet -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Manrope:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Manrope:wght@600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -42,7 +46,7 @@
         <span class="brand-badge" aria-hidden="true">RM</span>
         <span class="brand-name">Rohit Manaware</span>
       </a>
-      
+
       <!-- Desktop Navigation -->
       <nav class="main-nav" id="desktop-nav" aria-label="Main Navigation">
         <a href="#about">About</a>
@@ -52,33 +56,33 @@
         <a href="#certifications">Credentials</a>
         <a href="#contact">Contact</a>
       </nav>
-      
+
       <!-- Header Actions & Mobile Menu Toggle -->
       <div class="header-actions">
         <a class="btn btn-outline-sm hide-mobile-sm" href="assets/Rohit-Manaware-Resume.pdf" target="_blank" rel="noopener">Resume ↗</a>
         <a class="btn btn-primary-sm hide-mobile-sm" href="mailto:rohitmanaware@gmail.com">Let's Connect ↗</a>
-        
-        <!-- Accessible Mobile Hamburger Button -->
-        <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-expanded="false" aria-controls="mobile-nav-menu" aria-label="Toggle navigation menu">
+
+        <button class="mobile-nav-toggle" id="mobile-nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav-menu" aria-label="Toggle navigation menu">
           <span class="hamburger-bar" aria-hidden="true"></span>
           <span class="hamburger-bar" aria-hidden="true"></span>
           <span class="hamburger-bar" aria-hidden="true"></span>
         </button>
       </div>
     </div>
-    
-    <!-- Accessible Mobile Navigation Drawer / Dropdown -->
+
+    <!-- Accessible Mobile Navigation Drawer -->
     <div class="mobile-nav-menu" id="mobile-nav-menu" aria-label="Mobile Navigation Menu" hidden>
       <div class="mobile-nav-inner">
         <a class="mobile-nav-link" href="#about">About Me</a>
         <a class="mobile-nav-link" href="#experience">Professional Experience</a>
-        <a class="mobile-nav-link" href="#projects">Featured Projects</a>
+        <a class="mobile-nav-link" href="#projects">Featured Projects (6)</a>
         <a class="mobile-nav-link" href="#skills">Skills &amp; Technologies</a>
-        <a class="mobile-nav-link" href="#certifications">Credentials &amp; Education</a>
+        <a class="mobile-nav-link" href="#certifications">Education &amp; Certifications</a>
+        <a class="mobile-nav-link" href="#profiles">Digital Company Profiles</a>
         <a class="mobile-nav-link" href="#contact">Contact &amp; Connect</a>
         <div class="mobile-nav-actions">
           <a class="btn btn-primary mobile-action-btn" href="assets/Rohit-Manaware-Resume.pdf" target="_blank" rel="noopener">Download Master Resume (PDF) ↗</a>
-          <a class="btn btn-secondary mobile-action-btn" href="mailto:rohitmanaware@gmail.com">Send Email ↗</a>
+          <a class="btn btn-secondary mobile-action-btn" href="mailto:rohitmanaware@gmail.com">Email: rohitmanaware@gmail.com ↗</a>
         </div>
       </div>
     </div>
@@ -87,7 +91,7 @@
   <!-- ==================== MAIN CONTENT LANDMARK ==================== -->
   <main id="main-content">
 
-    <!-- ==================== HERO SECTION ==================== -->
+    <!-- ==================== HERO SECTION (NAVY) ==================== -->
     <section class="hero-section" id="home" aria-labelledby="hero-title">
       <div class="hero-container">
         <div class="hero-content">
@@ -95,637 +99,841 @@
             <span class="pill-dot" aria-hidden="true"></span>
             <span>BUSINESS SYSTEMS &bull; OPERATIONS &bull; DIGITAL PLATFORMS</span>
           </div>
+
           <h1 class="hero-title" id="hero-title">
-            ROHIT <span class="gradient-text">MANAWARE</span>
+            ROHIT <span class="title-accent">MANAWARE</span>
           </h1>
           <h2 class="hero-subtitle">
             Business Systems &amp; Digital Solutions Professional
           </h2>
           <p class="hero-subline">
-            Business Operations &bull; Commercial Finance &bull; Process Automation &bull; Data &amp; MIS &bull; Full-Stack Digital Platforms
+            Operations &bull; Commercial Finance &bull; Process Automation &bull; Data &amp; MIS &bull; Full-Stack Platforms
           </p>
           <p class="hero-description">
-            Bridging 8+ years of progressive professional experience across business operations, commercial administration, financial reconciliation, and team leadership with practical, AI-assisted full-stack software development. Proven record of translating real-world operational challenges into structured digital outcomes.
+            Bridging 8+ years of business operations, financial reconciliation, and team leadership with practical, AI-assisted full-stack development to turn operational friction into reliable digital systems.
           </p>
+
           <div class="hero-cta-group">
-            <a class="btn btn-primary" href="#projects">View Featured Projects ↓</a>
-            <a class="btn btn-secondary" href="assets/Rohit-Manaware-Resume.pdf" target="_blank" rel="noopener">
-              <span>Download Master Resume (PDF)</span>
-              <span class="arrow-icon" aria-hidden="true">↗</span>
-            </a>
-            <a class="btn btn-ghost" href="https://github.com/ifeelrohit" target="_blank" rel="noopener">
-              <span>GitHub Profile</span>
-              <span class="arrow-icon" aria-hidden="true">↗</span>
-            </a>
-            <a class="btn btn-ghost" href="https://www.linkedin.com/in/rohit-manaware/" target="_blank" rel="noopener">
-              <span>LinkedIn</span>
-              <span class="arrow-icon" aria-hidden="true">↗</span>
+            <a class="btn btn-primary" href="#projects">Explore 6 Projects ↓</a>
+            <a class="btn btn-cream" href="assets/Rohit-Manaware-Resume.pdf" target="_blank" rel="noopener">
+              <span>Master Resume (PDF)</span>
+              <span aria-hidden="true">↗</span>
             </a>
           </div>
+          <div class="hero-social-row">
+            <a class="btn btn-ghost-sm" href="https://github.com/ifeelrohit" target="_blank" rel="noopener">GitHub ↗</a>
+            <a class="btn btn-ghost-sm" href="https://www.linkedin.com/in/rohit-manaware/" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a class="btn btn-ghost-sm" href="https://agecohouse.in/" target="_blank" rel="noopener">Live AGECO Platform ↗</a>
+          </div>
         </div>
-        
-        <div class="hero-visual" aria-hidden="true">
-          <div class="visual-card">
-            <div class="card-inner">
-              <div class="visual-header">
-                <span class="status-indicator"></span>
-                <span class="visual-label">PROFESSIONAL PROFILE</span>
-              </div>
-              <div class="visual-body">
-                <div class="metric-block">
-                  <span class="metric-number">8+</span>
-                  <span class="metric-label">Years Across Business Operations, Finance &amp; Leadership</span>
-                </div>
-                <div class="visual-divider"></div>
-                <div class="capability-tags">
-                  <span class="cap-tag">Commercial Administration</span>
-                  <span class="cap-tag">Accounts &amp; GST Reconciliation</span>
-                  <span class="cap-tag">Team Leadership (10+ Staff)</span>
-                  <span class="cap-tag">Advanced Excel &amp; VBA MIS</span>
-                  <span class="cap-tag">AI-Assisted Full-Stack Web</span>
-                  <span class="cap-tag">PostgreSQL &amp; REST APIs</span>
-                </div>
-              </div>
-              <div class="visual-footer">
-                <span class="foot-text">Active Production Deployments &bull; 2026</span>
-              </div>
+
+        <!-- Contrasting Cream Profile & Capability Panel -->
+        <aside class="hero-panel" aria-label="Professional profile highlights">
+          <div class="panel-top">
+            <span class="panel-status">
+              <span class="panel-dot" aria-hidden="true"></span>
+              EXECUTIVE SNAPSHOT
+            </span>
+            <span class="panel-location">Indore, India</span>
+          </div>
+
+          <div class="panel-metrics">
+            <div class="panel-metric">
+              <span class="metric-value">8+</span>
+              <span class="metric-text">Years in Business Operations &amp; Finance</span>
+            </div>
+            <div class="panel-metric">
+              <span class="metric-value">10+</span>
+              <span class="metric-text">Team Associates Supervised</span>
             </div>
           </div>
-        </div>
+
+          <div class="panel-divider"></div>
+
+          <div class="panel-focus-label">CORE CAPABILITY AREAS</div>
+          <div class="panel-chips">
+            <span class="panel-chip">Commercial Administration</span>
+            <span class="panel-chip">GST &amp; Ledger Matching</span>
+            <span class="panel-chip">Advanced Excel &amp; VBA</span>
+            <span class="panel-chip">React &amp; Node.js</span>
+            <span class="panel-chip">PostgreSQL &amp; FastAPI</span>
+            <span class="panel-chip">AI-Assisted Systems</span>
+          </div>
+
+          <div class="panel-footer">
+            <span>Manager – Operations &amp; Administration</span>
+            <span class="panel-badge">ACTIVE 2026</span>
+          </div>
+        </aside>
       </div>
     </section>
 
-    <!-- ==================== ABOUT ME SECTION ==================== -->
-    <section class="section-container" id="about" aria-labelledby="about-title">
-      <div class="section-header">
-        <span class="section-eyebrow">BACKGROUND &amp; CAPABILITIES</span>
-        <h2 class="section-title" id="about-title">About Me</h2>
-        <p class="section-desc">Bridging operational domain insight with practical modern software execution.</p>
-      </div>
-      
-      <div class="about-grid">
-        <div class="about-narrative">
-          <p>
-            I am a <strong>Business Systems and Digital Solutions Professional</strong> who combines deep, ground-level operational understanding with modern software development skills. Over the past 8+ years, I have progressed from operational associate roles to <strong>Manager – Operations &amp; Administration</strong>, actively managing commercial administration, procurement, warehouse dispatch, accounting reconciliation, and cross-functional teams.
-          </p>
-          <p>
-            Rather than viewing software engineering in isolation, I leverage technology as a direct catalyst to solve concrete operational friction. When faced with fragmented physical catalogues, I independently architected and built the <strong>AGECO Digital Platform</strong> from scratch utilizing modern AI-assisted engineering tools. When manual tax matching strained monthly accounting cycles, I built an automated <strong>GST Reconciliation Tool</strong> in Python.
-          </p>
-          <p>
-            My technical skill set represents practical project capability and an active career evolution. By combining strong business domain acumen with hands-on full-stack development (React, Node.js, Express, PostgreSQL) and data automation (Python, Advanced Excel/VBA), I translate ambiguous business needs into scalable, resilient digital solutions.
-          </p>
+    <!-- ==================== ABOUT SECTION (CREAM) ==================== -->
+    <section class="section-band band-cream" id="about" aria-labelledby="about-title">
+      <div class="section-inner">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow-pill">BACKGROUND &amp; CAPABILITIES</span>
+          <h2 class="section-title" id="about-title">Operational Domain Depth Meets Practical Software</h2>
+          <p class="section-desc">Translating day-to-day commercial, finance, and warehouse realities into structured digital workflows.</p>
         </div>
-        
-        <div class="about-pillars">
-          <div class="pillar-card">
-            <div class="pillar-icon" aria-hidden="true">🏛️</div>
-            <h3>Operational Continuity &amp; Leadership</h3>
-            <p>Supervising daily business activities, leading teams of 10+ associates, managing vendor quotations, inventory tracking, and resolving inter-departmental escalations.</p>
-          </div>
-          <div class="pillar-card">
-            <div class="pillar-icon" aria-hidden="true">📊</div>
-            <h3>Finance, Accounts &amp; MIS Automation</h3>
-            <p>Handling commercial billing, mini bills, challans, GST ledger matching, and authoring automated Excel/VBA tracking pipelines to eliminate reporting latency.</p>
-          </div>
-          <div class="pillar-card">
-            <div class="pillar-icon" aria-hidden="true">⚙️</div>
-            <h3>AI-Assisted Full-Stack Development</h3>
-            <p>Independently building, testing, and deploying production web platforms and data tools using React, Vite, Node.js, Express, and PostgreSQL.</p>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- ==================== PROFESSIONAL EXPERIENCE SECTION ==================== -->
-    <section class="section-container bg-alt" id="experience" aria-labelledby="experience-title">
-      <div class="section-header">
-        <span class="section-eyebrow">CAREER MILESTONES</span>
-        <h2 class="section-title" id="experience-title">Professional Experience</h2>
-        <p class="section-desc">Verified employment history from the approved master resume.</p>
-      </div>
-      
-      <div class="timeline">
-        <!-- Role 1 -->
-        <article class="timeline-item">
-          <div class="timeline-badge" aria-hidden="true"></div>
-          <div class="timeline-content">
-            <div class="exp-header-row">
-              <div>
-                <h3 class="role-title">Manager – Operations &amp; Administration</h3>
-                <div class="company-name">Automation &amp; General Electric Co &bull; Indore, India</div>
-              </div>
-              <div class="exp-period">April 2026 – Present</div>
-            </div>
-            <div class="career-progression">
-              <span>Career Progression:</span> Back Office &rarr; Social Media &amp; IT &rarr; HR Coordination &rarr; Manager – Operations &amp; Administration
-            </div>
-            <ul class="exp-bullets">
-              <li>Manage multi-departmental business workflows spanning commercial administration, procurement, inventory tracking, dispatch, and accounts.</li>
-              <li>Supervise daily administrative and operational activities, resolving cross-department bottlenecks and internal escalations to ensure business continuity.</li>
-              <li>Coordinate employee onboarding, resource allocation, and departmental communication across operational and technical personnel.</li>
-              <li>Spearhead digital business implementations, including digital catalogue organization and internal workflow coordination.</li>
-              <li>Oversee vendor coordination, client quotations, and dispatch verification for consumer and professional industrial electrical equipment.</li>
-            </ul>
-          </div>
-        </article>
-        
-        <!-- Role 2 -->
-        <article class="timeline-item">
-          <div class="timeline-badge" aria-hidden="true"></div>
-          <div class="timeline-content">
-            <div class="exp-header-row">
-              <div>
-                <h3 class="role-title">Operations &amp; Finance Associate / Team Lead</h3>
-                <div class="company-name">Sivi Fincorp &bull; Indore, India</div>
-              </div>
-              <div class="exp-period">January 2021 – March 2026</div>
-            </div>
-            <ul class="exp-bullets">
-              <li>Supervised and coordinated an operations team of 10+ associates managing high-volume financial workflows and loan processing operations.</li>
-              <li>Designed structured employee onboarding toolkits and operational SOPs to standardize training, improve process consistency, and support faster new-hire onboarding.</li>
-              <li>Monitored team workflow distribution, document accuracy, transaction compliance, and operational KPI milestones.</li>
-              <li>Liaised with internal credit teams and banking partners to investigate, escalate, and resolve operational discrepancies efficiently.</li>
-              <li>Engineered custom Excel/VBA reporting pipelines and tracking dashboards, improving operational visibility and MIS reporting turnaround times.</li>
-            </ul>
-          </div>
-        </article>
-        
-        <!-- Role 3 -->
-        <article class="timeline-item">
-          <div class="timeline-badge" aria-hidden="true"></div>
-          <div class="timeline-content">
-            <div class="exp-header-row">
-              <div>
-                <h3 class="role-title">Accountant &amp; Operations Supervisor</h3>
-                <div class="company-name">Siddhi Vinayak Industries &bull; Indore, India</div>
-              </div>
-              <div class="exp-period">2018 – 2020</div>
-            </div>
-            <ul class="exp-bullets">
-              <li>Prepared commercial delivery challans, customer quotations, and daily mini bills; handled core accounting ledgers and billing entries.</li>
-              <li>Conducted systematic physical verification of quantities, weights, and commercial transaction details prior to dispatch release.</li>
-              <li>Supervised warehouse cleaning, material readiness, and coordinated dispatch logistics with warehouse workers and transport personnel.</li>
-            </ul>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- ==================== FEATURED PROJECTS SECTION ==================== -->
-    <section class="section-container" id="projects" aria-labelledby="projects-title">
-      <div class="section-header">
-        <span class="section-eyebrow">TECHNICAL &amp; SOFTWARE IMPLEMENTATIONS</span>
-        <h2 class="section-title" id="projects-title">Featured Business Software Projects</h2>
-        <p class="section-desc">Practical systems engineered to solve genuine operational and commercial bottlenecks.</p>
-      </div>
-      
-      <!-- Flagship: AGECO Digital Platform -->
-      <article class="flagship-card">
-        <div class="flagship-preview">
-          <div class="browser-mockup">
-            <div class="browser-header">
-              <div class="browser-dots" aria-hidden="true">
-                <span class="dot red"></span>
-                <span class="dot yellow"></span>
-                <span class="dot green"></span>
-              </div>
-              <div class="browser-address">🔒 https://agecohouse.in/</div>
-            </div>
-            <div class="browser-body">
-              <div class="live-status-pill">
-                <span class="live-pulse" aria-hidden="true"></span>
-                <span>LIVE PRODUCTION PLATFORM</span>
-              </div>
-              <h3 class="mockup-title">AGECO Digital Platform (ADP)</h3>
-              <p class="mockup-desc">
-                Centralized enterprise platform unifying consumer &amp; industrial product catalogues, quotation inquiries, and administrative workflows.
+        <div class="about-layout">
+          <div class="about-cards-stack" data-reveal>
+            <div class="story-card">
+              <div class="story-kicker">01 &bull; PROGRESSIVE LEADERSHIP</div>
+              <p>
+                Over <strong>8+ years</strong> across operations, commercial administration, accounts reconciliation, and team supervision, I progressed from hands-on back-office execution to <strong>Manager – Operations &amp; Administration</strong>.
               </p>
-              <div class="mockup-tags">
-                <span>React</span>
-                <span>Vite</span>
-                <span>Node.js</span>
-                <span>Express</span>
-                <span>PostgreSQL</span>
-                <span>Prisma ORM</span>
+            </div>
+            <div class="story-card">
+              <div class="story-kicker">02 &bull; PRACTICAL SYSTEMS DELIVERY</div>
+              <p>
+                I build software to solve real operational bottlenecks—launching the <strong>AGECO Digital Platform</strong> with AI-assisted full-stack tools, automating <strong>GST ledger matching</strong> in Python, and engineering <strong>Excel/VBA MIS pipelines</strong>.
+              </p>
+            </div>
+          </div>
+
+          <div class="pillars-grid" data-reveal>
+            <article class="pillar-card">
+              <div class="icon-box icon-box-navy" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9v.01"/><path d="M9 12v.01"/><path d="M9 15v.01"/></svg>
               </div>
-              <a class="btn btn-primary-sm" href="https://agecohouse.in/" target="_blank" rel="noopener">Open Live Website ↗</a>
-            </div>
-          </div>
-        </div>
-        
-        <div class="flagship-details">
-          <div class="project-tag">FLAGSHIP ENTERPRISE SYSTEM</div>
-          <h3 class="project-name">AGECO Digital Platform (ADP)</h3>
-          <p class="project-overview">
-            An enterprise-oriented digital platform conceived and developed independently to solve catalog fragmentation across industrial electrical equipment and consumer products.
-          </p>
-          
-          <div class="project-breakdown">
-            <div class="breakdown-item">
-              <strong>Problem:</strong> Offline vendor price sheets and physical catalogues caused product discovery friction and delayed sales quotation cycles.
-            </div>
-            <div class="breakdown-item">
-              <strong>My Contribution:</strong> Independently designed, built, and deployed the full application stack from scratch using AI-assisted engineering tools. Authored frontend React components, backend Express REST controllers, modeled PostgreSQL schemas via Prisma ORM, and configured Nginx production hosting.
-            </div>
-            <div class="breakdown-item">
-              <strong>Business Value:</strong> Established an active, searchable digital platform deployed at agecohouse.in, standardizing technical specifications and accelerating RFQ inquiries.
-            </div>
-          </div>
-          
-          <div class="tech-pill-list">
-            <span class="tech-pill">React 18</span>
-            <span class="tech-pill">Vite</span>
-            <span class="tech-pill">Node.js</span>
-            <span class="tech-pill">Express.js</span>
-            <span class="tech-pill">PostgreSQL</span>
-            <span class="tech-pill">Prisma ORM</span>
-            <span class="tech-pill">JWT &amp; RBAC</span>
-            <span class="tech-pill">Nginx</span>
-          </div>
-          
-          <div class="project-links">
-            <a class="btn btn-primary-sm" href="https://agecohouse.in/" target="_blank" rel="noopener">Visit Live Production Site ↗</a>
-            <a class="btn btn-outline-sm" href="https://github.com/ifeelrohit" target="_blank" rel="noopener">View on GitHub ↗</a>
-          </div>
-        </div>
-      </article>
-      
-      <!-- 5 Secondary Project Cards Grid -->
-      <div class="projects-grid">
-        
-        <!-- Project 2: GST Reconciliation Tool -->
-        <article class="project-card">
-          <div class="card-top">
-            <div class="card-icon" aria-hidden="true">🧮</div>
-            <span class="status-badge success">Complete &bull; Standalone</span>
-          </div>
-          <h3 class="card-title">GST Reconciliation Tool</h3>
-          <p class="card-meta">Python &bull; Pandas &bull; Tkinter GUI &bull; PyInstaller &bull; GitHub Actions</p>
-          <p class="card-desc">
-            Automated financial data utility that compares government tax portal statements (GSTR-2B) against internal Tally accounting ledgers.
-          </p>
-          <div class="card-facts">
-            <div><strong>Problem:</strong> Labor-intensive manual invoice checking delayed monthly GST tax credit reconciliations.</div>
-            <div><strong>Solution:</strong> Conceived and built an intelligent 4-pass matching algorithm (exact, partial invoice invariant, PAN/date window, taxable value) with 8 compliance status categories and Excel audit schedule generation.</div>
-            <div><strong>Contribution:</strong> Conceived, developed, tested, and packaged into a zero-dependency Windows executable.</div>
-          </div>
-          <div class="card-actions">
-            <a class="link-btn" href="https://github.com/ifeelrohit/GST-Reconciliation-Tool" target="_blank" rel="noopener">GitHub Repository ↗</a>
-          </div>
-        </article>
+              <div class="pillar-body">
+                <h3>Operations &amp; Team Leadership</h3>
+                <p>Daily workflow supervision for 10+ associates, vendor procurement, inventory verification, and cross-team escalations.</p>
+              </div>
+            </article>
 
-        <!-- Project 3: Loan Operations Dashboard -->
-        <article class="project-card">
-          <div class="card-top">
-            <div class="card-icon" aria-hidden="true">📈</div>
-            <span class="status-badge info">Production Verified</span>
-          </div>
-          <h3 class="card-title">Loan Operations Dashboard</h3>
-          <p class="card-meta">Advanced Excel &bull; Custom VBA Macros &bull; Pivot Pipelines &bull; MIS Dashboards</p>
-          <p class="card-desc">
-            Operational reporting pipeline and executive analytics visualizer engineered during frontline financial operations leadership.
-          </p>
-          <div class="card-facts">
-            <div><strong>Problem:</strong> Fragmented branch tracking files created multi-hour delays in generating executive pipeline reports.</div>
-            <div><strong>Solution:</strong> Automated multi-branch data consolidation, modeled the 6-stage loan lifecycle, calculated business-day turnaround times via <code>NETWORKDAYS</code>, and established SLA breach triggers.</div>
-            <div><strong>Contribution:</strong> Designed the operational schema, authored VBA consolidation macros, and led daily review meetings.</div>
-          </div>
-          <div class="card-actions">
-            <span class="status-note">Internal Financial Operations Tool &bull; Sivi Fincorp</span>
-          </div>
-        </article>
+            <article class="pillar-card">
+              <div class="icon-box icon-box-navy" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 16l4-4 4 4 6-6"/></svg>
+              </div>
+              <div class="pillar-body">
+                <h3>Finance, GST &amp; MIS Automation</h3>
+                <p>Commercial billing, challans, GSTR-2B matching logic, and Excel/VBA reporting pipelines for faster visibility.</p>
+              </div>
+            </article>
 
-        <!-- Project 4: Professional Back-Office Pro -->
-        <article class="project-card">
-          <div class="card-top">
-            <div class="card-icon" aria-hidden="true">💼</div>
-            <span class="status-badge neutral">Prototype</span>
-          </div>
-          <h3 class="card-title">Professional Back-Office Pro</h3>
-          <p class="card-meta">Python (Flask) &bull; TypeScript &bull; SQLite / PostgreSQL &bull; SaaS Dashboard</p>
-          <p class="card-desc">
-            Enterprise-style back-office management system prototype designed to streamline administrative task tracking and document workflows.
-          </p>
-          <div class="card-facts">
-            <div><strong>Problem:</strong> Small operations teams require lightweight, responsive tools to track customer workflows and document handoffs.</div>
-            <div><strong>Solution:</strong> Developed a responsive SaaS-inspired interface with relational status transitions, task queues, and REST API endpoints.</div>
-          </div>
-          <div class="card-actions">
-            <a class="link-btn" href="https://github.com/ifeelrohit/Professional-BackOffice-Pro-Web-Application" target="_blank" rel="noopener">GitHub Repository ↗</a>
-          </div>
-        </article>
-
-        <!-- Project 5: Employee Management System -->
-        <article class="project-card">
-          <div class="card-top">
-            <div class="card-icon" aria-hidden="true">👥</div>
-            <span class="status-badge neutral">Backend API</span>
-          </div>
-          <h3 class="card-title">Employee Management System</h3>
-          <p class="card-meta">FastAPI &bull; PostgreSQL &bull; SQLAlchemy &bull; Pydantic &bull; Swagger UI</p>
-          <p class="card-desc">
-            Production-ready RESTful backend service for employee organizational hierarchies, role mapping, and departmental resource tracking.
-          </p>
-          <div class="card-facts">
-            <div><strong>Problem:</strong> Lack of clean schema validation and structured relational endpoints for employee recordkeeping.</div>
-            <div><strong>Solution:</strong> Implemented robust Pydantic data validation models, SQLAlchemy ORM mappings, and automated OpenAPI documentation.</div>
-          </div>
-          <div class="card-actions">
-            <a class="link-btn" href="https://github.com/ifeelrohit/employee-management-system" target="_blank" rel="noopener">GitHub Repository ↗</a>
-          </div>
-        </article>
-
-        <!-- Project 6: Finance AI Assistant -->
-        <article class="project-card">
-          <div class="card-top">
-            <div class="card-icon" aria-hidden="true">🤖</div>
-            <span class="status-badge neutral">AI Advisory</span>
-          </div>
-          <h3 class="card-title">Finance AI Assistant</h3>
-          <p class="card-meta">Claude API &bull; Prompt Engineering &bull; Domain Knowledge Retrieval &bull; Python</p>
-          <p class="card-desc">
-            AI advisory prototype equipped with a custom knowledge base covering Indian retail and MSME loan products.
-          </p>
-          <div class="card-facts">
-            <div><strong>Problem:</strong> Borrowers often struggle to compare complex banking eligibility criteria and documentation requirements.</div>
-            <div><strong>Solution:</strong> Developed structured prompt flows and domain logic to help users compare interest rates, tenure guidelines, and checklist items.</div>
-          </div>
-          <div class="card-actions">
-            <a class="link-btn" href="https://github.com/ifeelrohit/finance-ai-assistant" target="_blank" rel="noopener">GitHub Repository ↗</a>
-          </div>
-        </article>
-        
-      </div>
-    </section>
-
-    <!-- ==================== SKILLS & TECHNOLOGIES SECTION ==================== -->
-    <section class="section-container bg-alt" id="skills" aria-labelledby="skills-title">
-      <div class="section-header">
-        <span class="section-eyebrow">COMPETENCY MATRIX</span>
-        <h2 class="section-title" id="skills-title">Skills &amp; Technologies</h2>
-        <p class="section-desc">Practical competencies supported by 8+ years of business experience, completed projects, and real codebases.</p>
-      </div>
-      
-      <div class="skills-grid">
-        <div class="skill-category">
-          <h3>🏢 Business &amp; Operations</h3>
-          <ul class="skill-list">
-            <li>Business Operations &amp; Continuity</li>
-            <li>Commercial Administration</li>
-            <li>Procurement &amp; Vendor Coordination</li>
-            <li>Inventory &amp; Dispatch Tracking</li>
-            <li>Standard Operating Procedures (SOPs)</li>
-            <li>Cross-Functional Team Leadership</li>
-          </ul>
-        </div>
-
-        <div class="skill-category">
-          <h3>💰 Finance &amp; Commercial MIS</h3>
-          <ul class="skill-list">
-            <li>Commercial Billing &amp; Mini Bills</li>
-            <li>Delivery Challans &amp; Quotations</li>
-            <li>Accounts Ledger Reconciliation</li>
-            <li>GSTR-2B Input Tax Credit Matching</li>
-            <li>Financial Operational Audits</li>
-            <li>Compliance Verification</li>
-          </ul>
-        </div>
-
-        <div class="skill-category">
-          <h3>📊 Data Analytics &amp; Reporting</h3>
-          <ul class="skill-list">
-            <li>Advanced Excel (XLOOKUP, Nested IFs)</li>
-            <li>Multi-Sheet Financial Modeling</li>
-            <li>Dynamic Pivot Pipelines</li>
-            <li>VBA Macro Automation</li>
-            <li>Python for Data (Pandas)</li>
-            <li>Operational KPI Dashboards</li>
-          </ul>
-        </div>
-
-        <div class="skill-category">
-          <h3>⚙️ Programming &amp; Backend</h3>
-          <ul class="skill-list">
-            <li>Node.js &amp; Express.js</li>
-            <li>Python (FastAPI, Flask)</li>
-            <li>RESTful API Design &amp; Routing</li>
-            <li>JWT Authentication &amp; RBAC</li>
-            <li>JSON Schema Validation</li>
-            <li>PyInstaller Binary Packaging</li>
-          </ul>
-        </div>
-
-        <div class="skill-category">
-          <h3>🎨 Frontend Development</h3>
-          <ul class="skill-list">
-            <li>React 18 &amp; Vite</li>
-            <li>JavaScript (ES6+)</li>
-            <li>TypeScript Fundamentals</li>
-            <li>HTML5 &amp; Modern CSS3</li>
-            <li>Tailwind CSS Utility Styling</li>
-            <li>Print-CSS for A4 PDF Generation</li>
-          </ul>
-        </div>
-
-        <div class="skill-category">
-          <h3>🗄️ Databases &amp; ORM</h3>
-          <ul class="skill-list">
-            <li>PostgreSQL</li>
-            <li>Prisma ORM (Data Modeling)</li>
-            <li>SQLAlchemy ORM</li>
-            <li>SQLite</li>
-            <li>Relational Database Design</li>
-            <li>Schema Migrations &amp; Indexing</li>
-          </ul>
-        </div>
-
-        <div class="skill-category">
-          <h3>🧠 AI &amp; Process Automation</h3>
-          <ul class="skill-list">
-            <li>AI-Assisted Software Development</li>
-            <li>Prompt Engineering (Claude, ChatGPT)</li>
-            <li>Applied LLM Workflow Integration</li>
-            <li>Claude API Integration</li>
-            <li>Automated Ingestion Pipelines</li>
-            <li>Desktop Workflow Automation</li>
-          </ul>
-        </div>
-
-        <div class="skill-category">
-          <h3>🛠️ Developer Tools &amp; Infra</h3>
-          <ul class="skill-list">
-            <li>Git &amp; GitHub Version Control</li>
-            <li>GitHub Actions (CI/CD Pipelines)</li>
-            <li>Nginx (Reverse Proxy &amp; SSL)</li>
-            <li>GitHub Pages Hosting</li>
-            <li>VS Code</li>
-            <li>Postman Concepts</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== EDUCATION & CERTIFICATIONS SECTION ==================== -->
-    <section class="section-container" id="certifications" aria-labelledby="credentials-title">
-      <div class="section-header">
-        <span class="section-eyebrow">VERIFIED ACADEMIC &amp; PROFESSIONAL BACKGROUND</span>
-        <h2 class="section-title" id="credentials-title">Education &amp; Certifications</h2>
-        <p class="section-desc">Credentials strictly verified against approved institutional certificates and degree records.</p>
-      </div>
-      
-      <div class="edu-cert-container">
-        <!-- Education Block -->
-        <div class="edu-block">
-          <h3 class="block-heading">🎓 Academic Education</h3>
-          <div class="edu-card">
-            <div class="edu-degree">Master of Science (M.Sc.) — Chemistry</div>
-            <div class="edu-meta">Holkar Science College, Indore &bull; 2025</div>
-          </div>
-          <div class="edu-card">
-            <div class="edu-degree">Bachelor of Science (B.Sc.) — Seed Technology</div>
-            <div class="edu-meta">PGOI, Indore &bull; 2022</div>
-          </div>
-        </div>
-        
-        <!-- Certifications Block -->
-        <div class="cert-block">
-          <h3 class="block-heading">📜 Professional Certifications (All 8 Verified)</h3>
-          
-          <div class="cert-group">
-            <h4>AI &amp; Emerging Technologies</h4>
-            <ul class="cert-list">
-              <li><strong>Google AI Essentials:</strong> Google / Coursera (2026)</li>
-              <li><strong>AI Fluency: Framework &amp; Foundations:</strong> Anthropic</li>
-              <li><strong>Claude 101:</strong> Anthropic</li>
-              <li><strong>ChatGPT 101: What is ChatGPT?:</strong> Simplilearn SkillUp (2026)</li>
-              <li><strong>AI Tools &amp; ChatGPT Workshop:</strong> be10x (2026)</li>
-            </ul>
-          </div>
-          
-          <div class="cert-group">
-            <h4>Data Analytics &amp; Tools</h4>
-            <ul class="cert-list">
-              <li><strong>Data Analytics and Visualization Job Simulation:</strong> Accenture / Forage (2025)</li>
-              <li><strong>Data Analytics Job Simulation:</strong> Deloitte / Forage (2026)</li>
-              <li><strong>Introduction to MS Excel:</strong> Microsoft / Simplilearn SkillUp (2026)</li>
-            </ul>
+            <article class="pillar-card">
+              <div class="icon-box icon-box-navy" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 18v3"/><path d="M8 10l2 2-2 2"/><path d="M13 14h3"/></svg>
+              </div>
+              <div class="pillar-body">
+                <h3>AI-Assisted Full-Stack Systems</h3>
+                <p>Building and deploying production web platforms and REST APIs with React, Vite, Node.js, Express, and PostgreSQL.</p>
+              </div>
+            </article>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== DIGITAL PROFILES & MEDIA SHOWCASE ==================== -->
-    <section class="section-container bg-alt" id="profiles" aria-labelledby="profiles-title">
-      <div class="section-header">
-        <span class="section-eyebrow">DIGITAL PUBLISHING &amp; MEDIA</span>
-        <h2 class="section-title" id="profiles-title">Digital Company Profiles &amp; Media</h2>
-        <p class="section-desc">Corporate division profiles and technical product media created for commercial marketing.</p>
+    <!-- ==================== EXPERIENCE SECTION (NAVY) ==================== -->
+    <section class="section-band band-navy" id="experience" aria-labelledby="experience-title">
+      <div class="section-inner">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow-text">CAREER TIMELINE</span>
+          <h2 class="section-title" id="experience-title">Professional Experience</h2>
+          <p class="section-desc">Verified career progression across manufacturing, financial operations, and commercial administration.</p>
+        </div>
+
+        <div class="timeline">
+          <!-- Role 1 -->
+          <article class="timeline-item" data-reveal>
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="exp-top">
+                <div class="exp-identity">
+                  <span class="company-pill">Automation &amp; General Electric Co &bull; Indore</span>
+                  <h3 class="role-title">Manager – Operations &amp; Administration</h3>
+                </div>
+                <span class="period-badge period-coral">April 2026 – Present</span>
+              </div>
+              <div class="progression-bar">
+                <span class="prog-label">Progression:</span>
+                <span>Back Office</span> &rarr; <span>Social Media &amp; IT</span> &rarr; <span>HR Coordination</span> &rarr; <strong>Manager</strong>
+              </div>
+              <ul class="exp-list">
+                <li>Manage workflows across commercial administration, procurement, inventory tracking, dispatch, and accounts.</li>
+                <li>Supervise daily operations, resolving cross-departmental bottlenecks and internal escalations.</li>
+                <li>Coordinate employee onboarding, resource allocation, and digital catalogue modernization.</li>
+                <li>Oversee vendor coordination, client quotations, and dispatch verification for industrial electrical equipment.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Role 2 -->
+          <article class="timeline-item" data-reveal>
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="exp-top">
+                <div class="exp-identity">
+                  <span class="company-pill">Sivi Fincorp &bull; Indore</span>
+                  <h3 class="role-title">Operations &amp; Finance Associate / Team Lead</h3>
+                </div>
+                <span class="period-badge">Jan 2021 – March 2026</span>
+              </div>
+              <ul class="exp-list">
+                <li>Supervised and coordinated an operations team of 10+ associates managing high-volume loan processing workflows.</li>
+                <li>Designed structured onboarding toolkits and SOPs to standardize training and process consistency.</li>
+                <li>Monitored workflow distribution, document accuracy, compliance checks, and operational KPI milestones.</li>
+                <li>Liaised with credit teams and banking partners to resolve operational discrepancies and escalations.</li>
+                <li>Engineered custom Excel/VBA reporting pipelines and tracking dashboards for MIS turnaround visibility.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Role 3 -->
+          <article class="timeline-item" data-reveal>
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="exp-top">
+                <div class="exp-identity">
+                  <span class="company-pill">Siddhi Vinayak Industries &bull; Indore</span>
+                  <h3 class="role-title">Accountant &amp; Operations Supervisor</h3>
+                </div>
+                <span class="period-badge">2018 – 2020</span>
+              </div>
+              <ul class="exp-list">
+                <li>Prepared commercial delivery challans, customer quotations, and daily mini bills; managed core accounting ledgers.</li>
+                <li>Executed physical verification of quantities, weights, and commercial transaction details prior to dispatch.</li>
+                <li>Supervised warehouse material readiness and coordinated logistics with floor staff and transport partners.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
       </div>
-      
-      <div class="profiles-grid">
-        <div class="profile-card">
-          <div class="profile-cover c1">
-            <small>ARCHITECTURAL SPECIFICATION</small>
-            <strong>AGECO HOUSE</strong>
-            <span>A4 Executive Profile</span>
-          </div>
-          <div class="profile-content">
-            <h4>AGECO House A4 Profile</h4>
-            <p>Print-ready A4 executive document detailing architectural electrical installations.</p>
-            <a class="link-btn" href="https://ifeelrohit.github.io/Ageco-company-profile/company-profiles/ageco-house-a4-pdf.html" target="_blank" rel="noopener">View A4 Profile ↗</a>
-          </div>
+    </section>
+
+    <!-- ==================== FEATURED PROJECTS SECTION (CREAM — HIGHEST PRIORITY) ==================== -->
+    <section class="section-band band-cream" id="projects" aria-labelledby="projects-title">
+      <div class="section-inner">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow-pill">TECHNICAL &amp; SOFTWARE IMPLEMENTATIONS</span>
+          <h2 class="section-title" id="projects-title">Featured Business Software Projects</h2>
+          <p class="section-desc">Six real-world business platforms, automation utilities, and engineering prototypes.</p>
         </div>
 
-        <div class="profile-card">
-          <div class="profile-cover c2">
-            <small>CORPORATE SHOWCASE</small>
-            <strong>AGECO INDIA</strong>
-            <span>Web + A4 PDF</span>
+        <!-- 1. Flagship Project Card: AGECO Digital Platform (Genuine Live Screenshot) -->
+        <article class="flagship-card" data-reveal>
+          <div class="flagship-media">
+            <div class="preview-frame">
+              <div class="preview-chrome">
+                <div class="chrome-dots" aria-hidden="true">
+                  <span class="dot-coral"></span>
+                  <span class="dot-cream"></span>
+                  <span class="dot-navy"></span>
+                </div>
+                <div class="chrome-url">https://agecohouse.in/</div>
+                <span class="media-badge badge-live">LIVE SCREENSHOT</span>
+              </div>
+              <div class="preview-img-wrap">
+                <img src="assets/images/ageco-platform-preview.png" alt="Live homepage screenshot of the AGECO Digital Platform at agecohouse.in" loading="lazy">
+              </div>
+            </div>
           </div>
-          <div class="profile-content">
-            <h4>AGECO India Profile</h4>
-            <p>Interactive web presentation paired with an exact printable PDF format.</p>
-            <div class="split-links">
-              <a class="link-btn" href="https://ifeelrohit.github.io/Ageco-company-profile/company-profiles/ageco-india-web.html" target="_blank" rel="noopener">Web View ↗</a>
-              <a class="link-btn" href="https://ifeelrohit.github.io/Ageco-company-profile/company-profiles/ageco-india-a4-pdf.html" target="_blank" rel="noopener">A4 PDF ↗</a>
+
+          <div class="flagship-body">
+            <div class="flagship-label-row">
+              <span class="coral-tag">FLAGSHIP ENTERPRISE PLATFORM</span>
+            </div>
+            <h3 class="flagship-title">AGECO Digital Platform (ADP)</h3>
+            <p class="flagship-summary">
+              Full-stack B2B/consumer electrical catalogue and inquiry platform conceived, built, and deployed using AI-assisted engineering tools.
+            </p>
+
+            <div class="ps-grid">
+              <div class="ps-box">
+                <strong>Business Problem</strong>
+                <span>Fragmented physical catalogues and offline price sheets slowed product discovery and sales quotation cycles.</span>
+              </div>
+              <div class="ps-box">
+                <strong>Solution &amp; Outcome</strong>
+                <span>Built a React/Vite storefront, Node.js/Express REST API, and PostgreSQL/Prisma catalogue schema with admin workflows, live at <code>agecohouse.in</code>.</span>
+              </div>
+            </div>
+
+            <div class="tag-row">
+              <span class="tag-dark">React 18</span>
+              <span class="tag-dark">Vite</span>
+              <span class="tag-dark">Node.js</span>
+              <span class="tag-dark">Express.js</span>
+              <span class="tag-dark">PostgreSQL</span>
+              <span class="tag-dark">Prisma ORM</span>
+              <span class="tag-dark">Nginx</span>
+            </div>
+
+            <div class="card-cta-row">
+              <a class="btn btn-primary-sm" href="https://agecohouse.in/" target="_blank" rel="noopener">Visit Live Website ↗</a>
+              <a class="btn btn-outline-sm" href="https://github.com/ifeelrohit" target="_blank" rel="noopener">View on GitHub ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Projects 2 to 6 Grid -->
+        <div class="projects-grid">
+
+          <!-- 2. GST Reconciliation Tool (Genuine Application Screenshot) -->
+          <article class="project-card" data-reveal>
+            <div class="project-media">
+              <div class="media-topbar">
+                <span class="media-badge badge-screenshot">APP SCREENSHOT (DEMO)</span>
+                <span class="status-pill pill-navy">Standalone Utility</span>
+              </div>
+              <div class="project-img-box">
+                <img src="assets/images/gst-tool-preview.png" alt="GST Reconciliation Tool desktop interface showing GSTR-2B vs Tally demo workbook validation" loading="lazy">
+              </div>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">GST Reconciliation Tool</h3>
+              <p class="project-purpose">Automated Python utility comparing GSTR-2B portal returns against Tally purchase ledgers.</p>
+
+              <div class="project-ps">
+                <p><strong>Problem:</strong> Manual invoice-by-invoice checking delayed monthly tax credit verification.</p>
+                <p><strong>Solution:</strong> 4-pass matching engine with 8 reconciliation categories, Excel audit export, and standalone Windows packaging.</p>
+              </div>
+
+              <div class="tag-row">
+                <span class="tag-light">Python</span>
+                <span class="tag-light">Pandas</span>
+                <span class="tag-light">Tkinter GUI</span>
+                <span class="tag-light">PyInstaller</span>
+              </div>
+
+              <div class="project-footer">
+                <a class="btn btn-coral-card" href="https://github.com/ifeelrohit/GST-Reconciliation-Tool" target="_blank" rel="noopener">View Project &amp; Code ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Loan Operations Dashboard (Labeled CSS Illustration) -->
+          <article class="project-card" data-reveal>
+            <div class="project-media">
+              <div class="media-topbar">
+                <span class="media-badge badge-illustration">INTERFACE ILLUSTRATION</span>
+                <span class="status-pill pill-navy">Internal MIS Tool</span>
+              </div>
+              <div class="css-mockup mockup-loan" aria-label="Interface illustration of the 6-stage loan operations pipeline and turnaround monitor">
+                <div class="mock-head">
+                  <span>6-STAGE PIPELINE MONITOR</span>
+                  <span class="mock-chip">NETWORKDAYS TAT</span>
+                </div>
+                <div class="pipeline-steps">
+                  <span class="pipe-node">Sourced</span>
+                  <span class="pipe-node">Login</span>
+                  <span class="pipe-node active">Credit</span>
+                  <span class="pipe-node">Sanction</span>
+                  <span class="pipe-node">Disbursed</span>
+                </div>
+                <div class="mock-bars">
+                  <div class="mock-bar-row"><span>Consolidation</span><span class="bar-track"><span class="bar-fill w-85"></span></span></div>
+                  <div class="mock-bar-row"><span>SLA Watchlist</span><span class="bar-track"><span class="bar-fill coral w-60"></span></span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Loan Operations Dashboard</h3>
+              <p class="project-purpose">Excel &amp; VBA operational reporting pipeline for branch loan lifecycle tracking.</p>
+
+              <div class="project-ps">
+                <p><strong>Problem:</strong> Fragmented branch sheets delayed daily executive visibility into pending files.</p>
+                <p><strong>Solution:</strong> VBA macro consolidation tracking 6 lifecycle stages, working-day TAT via <code>NETWORKDAYS</code>, and SLA breach flags.</p>
+              </div>
+
+              <div class="tag-row">
+                <span class="tag-light">Advanced Excel</span>
+                <span class="tag-light">VBA Macros</span>
+                <span class="tag-light">Pivot Pipelines</span>
+                <span class="tag-light">MIS</span>
+              </div>
+
+              <div class="project-footer">
+                <span class="internal-note">Internal Financial Operations Tool &bull; Sivi Fincorp</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Professional Back-Office Pro (Labeled CSS Illustration) -->
+          <article class="project-card" data-reveal>
+            <div class="project-media">
+              <div class="media-topbar">
+                <span class="media-badge badge-illustration">UI ILLUSTRATION</span>
+                <span class="status-pill pill-navy">Web Prototype</span>
+              </div>
+              <div class="css-mockup mockup-backoffice" aria-label="UI illustration of the Professional Back-Office Pro task workflow board">
+                <div class="mock-head">
+                  <span>OPERATIONS WORKBENCH</span>
+                  <span class="mock-chip">SAAS UI</span>
+                </div>
+                <div class="kanban-cols">
+                  <div class="k-col">
+                    <div class="k-title">Queue</div>
+                    <div class="k-card"></div>
+                    <div class="k-card short"></div>
+                  </div>
+                  <div class="k-col">
+                    <div class="k-title">In Review</div>
+                    <div class="k-card coral"></div>
+                  </div>
+                  <div class="k-col">
+                    <div class="k-title">Done</div>
+                    <div class="k-card"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Professional Back-Office Pro</h3>
+              <p class="project-purpose">SaaS-style back-office web prototype for administrative task and document tracking.</p>
+
+              <div class="project-ps">
+                <p><strong>Problem:</strong> Small ops teams need lightweight workflows to track client handoffs and statuses.</p>
+                <p><strong>Solution:</strong> Responsive TypeScript dashboard paired with a Flask REST backend and relational status queues.</p>
+              </div>
+
+              <div class="tag-row">
+                <span class="tag-light">Python (Flask)</span>
+                <span class="tag-light">TypeScript</span>
+                <span class="tag-light">PostgreSQL</span>
+                <span class="tag-light">SQLite</span>
+              </div>
+
+              <div class="project-footer">
+                <a class="btn btn-coral-card" href="https://github.com/ifeelrohit/Professional-BackOffice-Pro-Web-Application" target="_blank" rel="noopener">View Project &amp; Code ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Employee Management System (Labeled CSS Illustration) -->
+          <article class="project-card" data-reveal>
+            <div class="project-media">
+              <div class="media-topbar">
+                <span class="media-badge badge-illustration">ARCHITECTURE ILLUSTRATION</span>
+                <span class="status-pill pill-navy">Backend API</span>
+              </div>
+              <div class="css-mockup mockup-api" aria-label="Architecture illustration of Employee Management System REST endpoints">
+                <div class="mock-head">
+                  <span>OPENAPI / SWAGGER</span>
+                  <span class="mock-chip">200 OK</span>
+                </div>
+                <div class="api-rows">
+                  <div class="api-row"><span class="verb">GET</span><code>/api/employees</code></div>
+                  <div class="api-row"><span class="verb post">POST</span><code>/api/departments</code></div>
+                  <div class="api-row"><span class="verb">PUT</span><code>/api/roles/{id}</code></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Employee Management System</h3>
+              <p class="project-purpose">RESTful backend service for organizational hierarchies, role mapping, and staffing records.</p>
+
+              <div class="project-ps">
+                <p><strong>Problem:</strong> Employee recordkeeping lacked strict schema validation and clean relational endpoints.</p>
+                <p><strong>Solution:</strong> Built FastAPI routes with Pydantic validation, SQLAlchemy ORM models, and automated OpenAPI docs.</p>
+              </div>
+
+              <div class="tag-row">
+                <span class="tag-light">FastAPI</span>
+                <span class="tag-light">PostgreSQL</span>
+                <span class="tag-light">SQLAlchemy</span>
+                <span class="tag-light">Pydantic</span>
+              </div>
+
+              <div class="project-footer">
+                <a class="btn btn-coral-card" href="https://github.com/ifeelrohit/employee-management-system" target="_blank" rel="noopener">View Project &amp; Code ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Finance AI Assistant (Labeled CSS Illustration) -->
+          <article class="project-card" data-reveal>
+            <div class="project-media">
+              <div class="media-topbar">
+                <span class="media-badge badge-illustration">CONCEPT ILLUSTRATION</span>
+                <span class="status-pill pill-navy">AI Prototype</span>
+              </div>
+              <div class="css-mockup mockup-ai" aria-label="Concept illustration of Finance AI Assistant prompt and loan eligibility flow">
+                <div class="mock-head">
+                  <span>ADVISORY WORKFLOW</span>
+                  <span class="mock-chip">CLAUDE API</span>
+                </div>
+                <div class="ai-flow">
+                  <div class="ai-bubble user">Compare MSME loan criteria</div>
+                  <div class="ai-bubble bot">Eligibility &bull; Tenure &bull; Docs Checklist</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Finance AI Assistant</h3>
+              <p class="project-purpose">AI advisory prototype with a domain knowledge base for Indian retail and MSME loans.</p>
+
+              <div class="project-ps">
+                <p><strong>Problem:</strong> Borrowers struggle to compare banking eligibility rules and document checklists.</p>
+                <p><strong>Solution:</strong> Structured prompt workflows and curated loan guidelines to guide rate and document comparisons.</p>
+              </div>
+
+              <div class="tag-row">
+                <span class="tag-light">Claude API</span>
+                <span class="tag-light">Prompt Engineering</span>
+                <span class="tag-light">Python</span>
+              </div>
+
+              <div class="project-footer">
+                <a class="btn btn-coral-card" href="https://github.com/ifeelrohit/finance-ai-assistant" target="_blank" rel="noopener">View Project &amp; Code ↗</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS & TECHNOLOGIES SECTION (NAVY) ==================== -->
+    <section class="section-band band-navy-alt" id="skills" aria-labelledby="skills-title">
+      <div class="section-inner">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow-text">COMPETENCY MATRIX</span>
+          <h2 class="section-title" id="skills-title">Skills &amp; Technologies</h2>
+          <p class="section-desc">Capabilities backed by 8+ years of operations leadership and documented software repositories.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card" data-reveal>
+            <div class="skill-head">
+              <div class="icon-box icon-box-coral" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <h3>Business &amp; Operations</h3>
+            </div>
+            <div class="skill-chips">
+              <span>Business Continuity</span>
+              <span>Commercial Admin</span>
+              <span>Procurement &amp; Vendors</span>
+              <span>Inventory &amp; Dispatch</span>
+              <span>SOP Design</span>
+              <span>Team Leadership (10+)</span>
+            </div>
+          </article>
+
+          <article class="skill-card" data-reveal>
+            <div class="skill-head">
+              <div class="icon-box icon-box-coral" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8"/><path d="M8 17h5"/></svg>
+              </div>
+              <h3>Finance &amp; Commercial MIS</h3>
+            </div>
+            <div class="skill-chips">
+              <span>Billing &amp; Mini Bills</span>
+              <span>Challans &amp; Quotations</span>
+              <span>Ledger Reconciliation</span>
+              <span>GSTR-2B Matching</span>
+              <span>Operational Audits</span>
+              <span>Compliance Checks</span>
+            </div>
+          </article>
+
+          <article class="skill-card" data-reveal>
+            <div class="skill-head">
+              <div class="icon-box icon-box-coral" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>
+              </div>
+              <h3>Data Analytics &amp; MIS</h3>
+            </div>
+            <div class="skill-chips">
+              <span>Advanced Excel</span>
+              <span>XLOOKUP / Pivot Tables</span>
+              <span>VBA Macro Automation</span>
+              <span>Python (Pandas)</span>
+              <span>KPI Dashboards</span>
+              <span>Data Validation</span>
+            </div>
+          </article>
+
+          <article class="skill-card" data-reveal>
+            <div class="skill-head">
+              <div class="icon-box icon-box-coral" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4"/><path d="M12 18v4"/><path d="M4.93 4.93l2.83 2.83"/><path d="M16.24 16.24l2.83 2.83"/><path d="M2 12h4"/><path d="M18 12h4"/><circle cx="12" cy="12" r="4"/></svg>
+              </div>
+              <h3>Backend &amp; APIs</h3>
+            </div>
+            <div class="skill-chips">
+              <span>Node.js &amp; Express</span>
+              <span>Python (FastAPI, Flask)</span>
+              <span>REST API Design</span>
+              <span>JWT &amp; RBAC</span>
+              <span>Pydantic Validation</span>
+              <span>PyInstaller Packaging</span>
+            </div>
+          </article>
+
+          <article class="skill-card" data-reveal>
+            <div class="skill-head">
+              <div class="icon-box icon-box-coral" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+              </div>
+              <h3>Frontend Development</h3>
+            </div>
+            <div class="skill-chips">
+              <span>React 18 &amp; Vite</span>
+              <span>JavaScript (ES6+)</span>
+              <span>TypeScript Basics</span>
+              <span>HTML5 &amp; CSS3</span>
+              <span>Tailwind CSS</span>
+              <span>A4 Print-CSS</span>
+            </div>
+          </article>
+
+          <article class="skill-card" data-reveal>
+            <div class="skill-head">
+              <div class="icon-box icon-box-coral" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+              </div>
+              <h3>Databases &amp; ORM</h3>
+            </div>
+            <div class="skill-chips">
+              <span>PostgreSQL</span>
+              <span>Prisma ORM</span>
+              <span>SQLAlchemy ORM</span>
+              <span>SQLite</span>
+              <span>Relational Modeling</span>
+              <span>Schema Migrations</span>
+            </div>
+          </article>
+
+          <article class="skill-card" data-reveal>
+            <div class="skill-head">
+              <div class="icon-box icon-box-coral" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+              </div>
+              <h3>AI &amp; Process Automation</h3>
+            </div>
+            <div class="skill-chips">
+              <span>AI-Assisted Coding</span>
+              <span>Prompt Engineering</span>
+              <span>Claude &amp; ChatGPT</span>
+              <span>Claude API</span>
+              <span>Ingestion Pipelines</span>
+              <span>Desktop Utilities</span>
+            </div>
+          </article>
+
+          <article class="skill-card" data-reveal>
+            <div class="skill-head">
+              <div class="icon-box icon-box-coral" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+              </div>
+              <h3>Developer Tools &amp; Infra</h3>
+            </div>
+            <div class="skill-chips">
+              <span>Git &amp; GitHub</span>
+              <span>GitHub Actions</span>
+              <span>Nginx &amp; SSL</span>
+              <span>GitHub Pages</span>
+              <span>VS Code</span>
+              <span>Postman Concepts</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION & CERTIFICATIONS SECTION (CREAM) ==================== -->
+    <section class="section-band band-cream" id="certifications" aria-labelledby="credentials-title">
+      <div class="section-inner">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow-pill">VERIFIED CREDENTIALS</span>
+          <h2 class="section-title" id="credentials-title">Education &amp; Certifications</h2>
+          <p class="section-desc">Academic degrees and all 8 professional certifications verified against issued certificates.</p>
+        </div>
+
+        <div class="credentials-layout">
+          <!-- Academic Education -->
+          <div class="edu-column" data-reveal>
+            <h3 class="column-heading">Academic Degrees</h3>
+            <div class="edu-stack">
+              <article class="edu-card">
+                <div class="edu-year">2025</div>
+                <div class="edu-details">
+                  <h4>Master of Science (M.Sc.) — Chemistry</h4>
+                  <p>Holkar Science College, Indore</p>
+                </div>
+              </article>
+
+              <article class="edu-card">
+                <div class="edu-year">2022</div>
+                <div class="edu-details">
+                  <h4>Bachelor of Science (B.Sc.) — Seed Technology</h4>
+                  <p>PGOI, Indore</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Certifications Cards -->
+          <div class="cert-column" data-reveal>
+            <h3 class="column-heading">Professional Certifications (8 Verified)</h3>
+
+            <div class="cert-category-label">AI &amp; Emerging Technologies (5)</div>
+            <div class="cert-grid">
+              <div class="cert-card">
+                <strong>Google AI Essentials</strong>
+                <span>Google / Coursera &bull; 2026</span>
+              </div>
+              <div class="cert-card">
+                <strong>AI Fluency: Framework &amp; Foundations</strong>
+                <span>Anthropic</span>
+              </div>
+              <div class="cert-card">
+                <strong>Claude 101</strong>
+                <span>Anthropic</span>
+              </div>
+              <div class="cert-card">
+                <strong>ChatGPT 101: What is ChatGPT?</strong>
+                <span>Simplilearn SkillUp &bull; 2026</span>
+              </div>
+              <div class="cert-card">
+                <strong>AI Tools &amp; ChatGPT Workshop</strong>
+                <span>be10x &bull; 2026</span>
+              </div>
+            </div>
+
+            <div class="cert-category-label">Data Analytics &amp; Spreadsheet Tools (3)</div>
+            <div class="cert-grid">
+              <div class="cert-card">
+                <strong>Data Analytics &amp; Visualization Job Simulation</strong>
+                <span>Accenture / Forage &bull; 2025</span>
+              </div>
+              <div class="cert-card">
+                <strong>Data Analytics Job Simulation</strong>
+                <span>Deloitte / Forage &bull; 2026</span>
+              </div>
+              <div class="cert-card">
+                <strong>Introduction to MS Excel</strong>
+                <span>Microsoft / Simplilearn SkillUp &bull; 2026</span>
+              </div>
             </div>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="profile-card">
-          <div class="profile-cover c3">
-            <small>INDUSTRIAL ENGINEERING</small>
-            <strong>AUTOMATION &amp; PANELS</strong>
-            <span>Web + A4 PDF</span>
-          </div>
-          <div class="profile-content">
-            <h4>Industrial Automation Profile</h4>
-            <p>Technical solutions catalogue for heavy-duty switchgears, panels, and motors.</p>
-            <div class="split-links">
-              <a class="link-btn" href="https://ifeelrohit.github.io/Ageco-company-profile/company-profiles/automation-web.html" target="_blank" rel="noopener">Web View ↗</a>
-              <a class="link-btn" href="https://ifeelrohit.github.io/Ageco-company-profile/company-profiles/automation-a4-pdf.html" target="_blank" rel="noopener">A4 PDF ↗</a>
-            </div>
-          </div>
+    <!-- ==================== DIGITAL PROFILES & MEDIA SHOWCASE (NAVY) ==================== -->
+    <section class="section-band band-navy" id="profiles" aria-labelledby="profiles-title">
+      <div class="section-inner">
+        <div class="section-header" data-reveal>
+          <span class="eyebrow-text">DIGITAL PUBLISHING &amp; MEDIA</span>
+          <h2 class="section-title" id="profiles-title">Digital Company Profiles</h2>
+          <p class="section-desc">Interactive corporate division profiles paired with print-ready A4 PDF formats.</p>
         </div>
 
-        <div class="profile-card">
-          <div class="profile-cover c4">
-            <small>COMMERCIAL GROUP</small>
-            <strong>BYA ENTERPRISE</strong>
-            <span>Web + A4 PDF</span>
-          </div>
-          <div class="profile-content">
-            <h4>BYA Business Profile</h4>
-            <p>Overview of consumer trade divisions, lighting fixtures, and retail lines.</p>
-            <div class="split-links">
-              <a class="link-btn" href="https://ifeelrohit.github.io/Ageco-company-profile/company-profiles/bya-web.html" target="_blank" rel="noopener">Web View ↗</a>
-              <a class="link-btn" href="https://ifeelrohit.github.io/Ageco-company-profile/company-profiles/bya-a4-pdf.html" target="_blank" rel="noopener">A4 PDF ↗</a>
+        <div class="profiles-grid">
+          <article class="profile-card" data-reveal>
+            <div class="profile-cover c1">
+              <small>ARCHITECTURAL SPECIFICATION</small>
+              <strong>AGECO HOUSE</strong>
+              <span>A4 Executive Profile</span>
             </div>
-          </div>
+            <div class="profile-content">
+              <h4>AGECO House A4 Profile</h4>
+              <p>Print-ready A4 executive document detailing architectural electrical installations.</p>
+              <a class="link-btn" href="https://ifeelrohit.github.io/Ageco-company-profile/company-profiles/ageco-house-a4-pdf.html" target="_blank" rel="noopener">View A4 Profile ↗</a>
+            </div>
+          </article>
+
+          <article class="profile-card" data-reveal>
+            <div class="profile-cover c2">
+              <small>CORPORATE SHOWCASE</small>
+              <strong>AGECO INDIA</strong>
+              <span>Web + A4 PDF</span>
+            </div>
+            <div class="profile-content">
+              <h4>AGECO India Profile</h4>
+              <p>Interactive web presentation paired with an exact printable PDF format.</p>
+              <div class="split-links">
+                <a class="link-btn" href="https://ifeelrohit.github.io/Ageco-company-profile/company-profiles/ageco-india-web.html" target="_blank" rel="noopener">Web View ↗</a>
+                <a class="link-btn" href="https://ifeelrohit.github.io/Ageco-company-profile/company-profiles/ageco-india-a4-pdf.html" target="_blank" rel="noopener">A4 PDF ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="profile-card" data-reveal>
+            <div class="profile-cover c3">
+              <small>INDUSTRIAL ENGINEERING</small>
+              <strong>AUTOMATION &amp; PANELS</strong>
+              <span>Web + A4 PDF</span>
+            </div>
+            <div class="profile-content">
+              <h4>Industrial Automation Profile</h4>
+              <p>Technical solutions catalogue for heavy-duty switchgears, panels, and motors.</p>
+              <div class="split-links">
+                <a class="link-btn" href="https://ifeelrohit.github.io/Ageco-company-profile/company-profiles/automation-web.html" target="_blank" rel="noopener">Web View ↗</a>
+                <a class="link-btn" href="https://ifeelrohit.github.io/Ageco-company-profile/company-profiles/automation-a4-pdf.html" target="_blank" rel="noopener">A4 PDF ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="profile-card" data-reveal>
+            <div class="profile-cover c4">
+              <small>COMMERCIAL GROUP</small>
+              <strong>BYA ENTERPRISE</strong>
+              <span>Web + A4 PDF</span>
+            </div>
+            <div class="profile-content">
+              <h4>BYA Business Profile</h4>
+              <p>Overview of consumer trade divisions, lighting fixtures, and retail lines.</p>
+              <div class="split-links">
+                <a class="link-btn" href="https://ifeelrohit.github.io/Ageco-company-profile/company-profiles/bya-web.html" target="_blank" rel="noopener">Web View ↗</a>
+                <a class="link-btn" href="https://ifeelrohit.github.io/Ageco-company-profile/company-profiles/bya-a4-pdf.html" target="_blank" rel="noopener">A4 PDF ↗</a>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
   </main>
 
-  <!-- ==================== CONTACT & FOOTER SECTION ==================== -->
+  <!-- ==================== CONTACT & FOOTER SECTION (DEEP NAVY) ==================== -->
   <footer class="site-footer" id="contact" aria-labelledby="contact-title">
     <div class="footer-container">
       <div class="footer-main">
-        <div class="footer-cta">
-          <span class="footer-eyebrow">PROFESSIONAL INQUIRIES &bull; COLLABORATION</span>
+        <div class="footer-cta" data-reveal>
+          <span class="eyebrow-text">PROFESSIONAL INQUIRIES &bull; COLLABORATION</span>
           <h2 class="footer-title" id="contact-title">Let's Connect.</h2>
           <p class="footer-desc">
-            Open to opportunities across business systems, business analysis, operations, commercial finance, process automation, and technology implementation.
+            Open to roles across business systems, business analysis, operations, commercial finance, process automation, and digital implementation.
           </p>
           <div class="footer-contact-buttons">
-            <a class="btn btn-whatsapp" href="https://wa.me/918818812654" target="_blank" rel="noopener" aria-label="Message Rohit Manaware on WhatsApp">
-              <span>Chat on WhatsApp</span>
-              <span class="btn-arrow" aria-hidden="true">↗</span>
-            </a>
-            <a class="btn btn-linkedin" href="https://www.linkedin.com/in/rohit-manaware/" target="_blank" rel="noopener" aria-label="View Rohit Manaware's LinkedIn Profile">
-              <span>View LinkedIn Profile</span>
-              <span class="btn-arrow" aria-hidden="true">↗</span>
-            </a>
-            <a class="btn btn-email" href="mailto:rohitmanaware@gmail.com" aria-label="Send email to rohitmanaware@gmail.com">
+            <a class="btn btn-primary" href="mailto:rohitmanaware@gmail.com" aria-label="Send email to rohitmanaware@gmail.com">
               <span>Email: rohitmanaware@gmail.com</span>
-              <span class="btn-arrow" aria-hidden="true">↗</span>
+              <span aria-hidden="true">↗</span>
             </a>
+            <div class="footer-secondary-row">
+              <a class="btn btn-secondary" href="https://www.linkedin.com/in/rohit-manaware/" target="_blank" rel="noopener" aria-label="View Rohit Manaware's LinkedIn Profile">LinkedIn ↗</a>
+              <a class="btn btn-secondary" href="https://wa.me/918818812654" target="_blank" rel="noopener" aria-label="Message Rohit Manaware on WhatsApp">WhatsApp ↗</a>
+            </div>
           </div>
         </div>
-        
-        <div class="footer-resume-box">
+
+        <div class="footer-resume-box" data-reveal>
           <a class="resume-card-link" href="assets/Rohit-Manaware-Resume.pdf" target="_blank" rel="noopener">
-            <div class="resume-icon" aria-hidden="true">▤</div>
-            <div class="resume-info">
-              <strong>Official Master Resume</strong>
-              <small>Approved 2-page publication resume covering background, skills, projects, and certifications.</small>
+            <div class="resume-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M12 18v-6"/><path d="M9 15l3 3 3-3"/></svg>
             </div>
-            <div class="resume-action-arrow" aria-hidden="true">›</div>
+            <div class="resume-info">
+              <strong>Official Master Resume (PDF)</strong>
+              <small>Approved 2-page resume covering experience, skills, projects, and certifications.</small>
+            </div>
+            <div class="resume-action-arrow" aria-hidden="true">↗</div>
           </a>
         </div>
       </div>
-      
+
       <div class="footer-bottom">
         <div class="bottom-brand">
           <b>RM</b>
@@ -736,52 +944,89 @@
         <div class="bottom-meta">
           <span>Indore, Madhya Pradesh, India</span>
           <span>&bull;</span>
-          <span>© 2026 &bull; All Rights Reserved</span>
+          <span>&copy; 2026 &bull; All Rights Reserved</span>
         </div>
       </div>
     </div>
   </footer>
 
-  <!-- ==================== ACCESSIBLE MOBILE NAV SCRIPT ==================== -->
+  <!-- ==================== MOBILE NAV & LIGHTWEIGHT REVEAL SCRIPT ==================== -->
   <script>
     (function() {
+      // Mobile navigation drawer
       const toggleBtn = document.getElementById('mobile-nav-toggle');
       const mobileMenu = document.getElementById('mobile-nav-menu');
-      if (!toggleBtn || !mobileMenu) return;
-
-      function toggleMenu(show) {
-        const isExpanded = show !== undefined ? show : toggleBtn.getAttribute('aria-expanded') !== 'true';
-        toggleBtn.setAttribute('aria-expanded', isExpanded);
-        toggleBtn.classList.toggle('is-active', isExpanded);
-        if (isExpanded) {
-          mobileMenu.removeAttribute('hidden');
-          mobileMenu.classList.add('is-open');
-        } else {
-          mobileMenu.setAttribute('hidden', '');
-          mobileMenu.classList.remove('is-open');
+      if (toggleBtn && mobileMenu) {
+        function toggleMenu(show) {
+          const isExpanded = show !== undefined ? show : toggleBtn.getAttribute('aria-expanded') !== 'true';
+          toggleBtn.setAttribute('aria-expanded', isExpanded);
+          toggleBtn.classList.toggle('is-active', isExpanded);
+          if (isExpanded) {
+            mobileMenu.removeAttribute('hidden');
+            mobileMenu.classList.add('is-open');
+          } else {
+            mobileMenu.setAttribute('hidden', '');
+            mobileMenu.classList.remove('is-open');
+          }
         }
+
+        toggleBtn.addEventListener('click', function(e) {
+          e.preventDefault();
+          toggleMenu();
+        });
+
+        document.addEventListener('keydown', function(e) {
+          if (e.key === 'Escape' && toggleBtn.getAttribute('aria-expanded') === 'true') {
+            toggleMenu(false);
+            toggleBtn.focus();
+          }
+        });
+
+        mobileMenu.querySelectorAll('a').forEach(function(link) {
+          link.addEventListener('click', function() {
+            toggleMenu(false);
+          });
+        });
       }
 
-      toggleBtn.addEventListener('click', function(e) {
-        e.preventDefault();
-        toggleMenu();
-      });
+      // Lightweight scroll reveal (respects prefers-reduced-motion; content stays visible without JS)
+      const revealEls = document.querySelectorAll('[data-reveal]');
+      if (!revealEls.length) return;
 
-      // Close mobile menu on Esc key
-      document.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape' && toggleBtn.getAttribute('aria-expanded') === 'true') {
-          toggleMenu(false);
-          toggleBtn.focus();
+      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduceMotion || !('IntersectionObserver' in window)) {
+        revealEls.forEach(function(el) { el.classList.add('is-revealed'); });
+        return;
+      }
+
+      function revealVisible() {
+        const threshold = window.innerHeight * 1.02;
+        revealEls.forEach(function(el) {
+          if (!el.classList.contains('is-revealed') && el.getBoundingClientRect().top < threshold) {
+            el.classList.add('is-revealed');
+          }
+        });
+      }
+
+      const observer = new IntersectionObserver(function(entries, obs) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-revealed');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.04, rootMargin: '0px 0px -20px 0px' });
+
+      revealEls.forEach(function(el) {
+        if (el.getBoundingClientRect().top < window.innerHeight * 0.98) {
+          el.classList.add('is-revealed');
+        } else {
+          observer.observe(el);
         }
       });
 
-      // Close menu when a navigation link is clicked
-      const navLinks = mobileMenu.querySelectorAll('a');
-      navLinks.forEach(function(link) {
-        link.addEventListener('click', function() {
-          toggleMenu(false);
-        });
-      });
+      window.addEventListener('scroll', revealVisible, { passive: true });
+      window.addEventListener('hashchange', function() { setTimeout(revealVisible, 60); });
     })();
   </script>
 
